@@ -242,6 +242,85 @@ ALLIANCES = {
         "rankLabels": {"R4": "Officers", "R3": "FC6-FC8", "R2": "FC5-Below", "R1": "Holiday"},
     },
  },
+ # 3178's screenshots arrived in a folder named 3174, a typo; the alliances are
+ # the same VKR/SIN/TTC/UFO/TEA tracked in 3178 since 2026.08.08, and the folder
+ # was renamed to match. The Labyrinth boards sit in the state folders:
+ # IMG_4864..4880 for 3178, IMG_4881..4897 for 3125.
+ "2026.10.31": {
+    "3125_THE": {
+        "tag": "THE", "name": "CartelFamily", "state": "3125",
+        "memberCount": 100, "memberCapacity": 100,
+        "infoTotalPower": 33_534_671_899,
+        "infoImage": "IMG_4766.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4767, 4777)],
+        "rankLabels": {"R4": "CONSIGLIER", "R3": "CAPOS", "R2": "SOLDIERS", "R1": "JAIL"},
+    },
+    "3125_LUV": {
+        "tag": "LUV", "name": "YouToDeath", "state": "3125",
+        "memberCount": 87, "memberCapacity": 100,
+        "infoTotalPower": 32_909_596_373,
+        "infoImage": "IMG_4777.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4778, 4787)],
+        "rankLabels": {"R4": "Soulbound", "R3": "Devoted", "R2": "Charmed", "R1": "Heartbeat"},
+    },
+    # Reads [ICE]landWarriors -- "Iceland" split across the tag. Unrelated to the
+    # [ICE]TUBIG tracked in 3213.
+    "3125_ICE": {
+        "tag": "ICE", "name": "landWarriors", "state": "3125",
+        "memberCount": 66, "memberCapacity": 100,
+        "infoTotalPower": 14_567_023_923,
+        "infoImage": "IMG_4787.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4788, 4795)],
+        "rankLabels": {"R4": "Deadly", "R3": "Damage", "R2": "Hit N Run", "R1": "Hit"},
+    },
+    "3125_HEA": {
+        "tag": "HEA", "name": "Heaven", "state": "3125",
+        "memberCount": 54, "memberCapacity": 100,
+        "infoTotalPower": 3_697_719_390,
+        "infoImage": "IMG_4795.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4796, 4802)],
+        "rankLabels": {"R4": "Soulbound", "R3": "Devoted", "R2": "Charmed", "R1": "Heartbeat"},
+    },
+    "3125_ARM": {
+        "tag": "ARM", "name": "GreatWolf", "state": "3125",
+        "memberCount": 65, "memberCapacity": 84,
+        "infoTotalPower": 2_492_330_245,
+        "infoImage": "IMG_4802.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4803, 4810)],
+        "rankLabels": {"R4": "Senior", "R3": "Elite", "R2": "Active", "R1": "Inactive"},
+    },
+    "3178_VKR": {
+        "tag": "VKR", "name": "Pumpkings", "state": "3178",
+        "memberCount": 100, "memberCapacity": 100,
+        "infoTotalPower": 40_790_103_337,
+        "infoImage": "IMG_4810.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4811, 4821)],
+        "rankLabels": {"R4": "Jarls", "R3": "Karls", "R2": "Thralls", "R1": "Draugr"},
+    },
+    "3178_SIN": {
+        "tag": "SIN", "name": "DevilsAdvocates", "state": "3178",
+        "memberCount": 99, "memberCapacity": 100,
+        "infoTotalPower": 36_014_952_990,
+        "infoImage": "IMG_4821.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4822, 4832)],
+        "rankLabels": {"R4": "R04", "R3": "R03", "R2": "Check msg", "R1": "Offline 5+"},
+    },
+    "3178_TTC": {
+        "tag": "TTC", "name": "東都", "state": "3178",
+        "memberCount": 91, "memberCapacity": 100,
+        "infoTotalPower": 31_220_877_168,
+        "infoImage": "IMG_4832.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4833, 4842)],
+        "rankLabels": {"R4": "연맹 계급 4", "R3": "연맹 계급 3",
+                       "R2": "연맹 계급 2", "R1": "연맹 계급 1"},
+    },
+    "3178_UFO": {
+        "tag": "UFO", "name": "Aliens", "state": "3178",
+        "memberCount": 97, "memberCapacity": 100,
+        "infoTotalPower": 30_025_922_107,
+        "infoImage": "IMG_4842.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4843, 4852)],
+        "rankLabels": {"R4": "Gold", "R3": "Silver", "R2": "Value", "R1": "Budget"},
+    },
+    "3178_TEA": {
+        "tag": "TEA", "name": "TheEternalArt", "state": "3178",
+        "memberCount": 61, "memberCapacity": 100,
+        "infoTotalPower": 11_671_509_391,
+        "infoImage": "IMG_4852.PNG", "rosterImages": ["IMG_%d.PNG" % n for n in range(4853, 4859)],
+        "rankLabels": {"R4": "Commanders", "R3": "Envoys", "R2": "Recruits", "R1": "Nomads"},
+    },
+ },
 }
 
 RANK_ORDER = ["R5", "R4", "R3", "R2", "R1"]
