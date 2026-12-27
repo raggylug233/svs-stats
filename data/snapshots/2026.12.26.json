@@ -234,7 +234,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1498,
-   "labyrinthRank": 43
+   "labyrinthRank": 43,
+   "troops": 359505300,
+   "troopsRank": 89,
+   "core": 141383747
   },
   {
    "chiefName": "Rolloᵛᵏʳ",
@@ -246,7 +249,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1760,
-   "labyrinthRank": 3
+   "labyrinthRank": 3,
+   "troops": 522525937,
+   "troopsRank": 7,
+   "core": 293292545
   },
   {
    "chiefName": "Schamser",
@@ -258,7 +264,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1714,
-   "labyrinthRank": 5
+   "labyrinthRank": 5,
+   "troops": 480489227,
+   "troopsRank": 16,
+   "core": 259260908
   },
   {
    "chiefName": "Mushroom",
@@ -270,7 +279,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1626,
-   "labyrinthRank": 9
+   "labyrinthRank": 9,
+   "troops": 441429645,
+   "troopsRank": 33,
+   "core": 261954043
   },
   {
    "chiefName": "FMC",
@@ -282,7 +294,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1505,
-   "labyrinthRank": 41
+   "labyrinthRank": 41,
+   "troops": 509637315,
+   "troopsRank": 8,
+   "core": 192348098
   },
   {
    "chiefName": "Peppermint",
@@ -294,7 +309,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1768,
-   "labyrinthRank": 2
+   "labyrinthRank": 2,
+   "troops": 411210849,
+   "troopsRank": 52,
+   "core": 286419456
   },
   {
    "chiefName": "Germ",
@@ -306,7 +324,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1592,
-   "labyrinthRank": 15
+   "labyrinthRank": 15,
+   "troops": 396285402,
+   "troopsRank": 60,
+   "core": 232566305
   },
   {
    "chiefName": "kaliグラ",
@@ -316,7 +337,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 476915912,
+   "troopsRank": 18,
+   "core": 128509542
   },
   {
    "chiefName": "ColossusX",
@@ -328,7 +352,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1428,
-   "labyrinthRank": 86
+   "labyrinthRank": 86,
+   "troops": 415065344,
+   "troopsRank": 47,
+   "core": 171675388
   },
   {
    "chiefName": "mynoghra",
@@ -360,7 +387,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1497,
-   "labyrinthRank": 45
+   "labyrinthRank": 45,
+   "troops": 607137826,
+   "troopsRank": 1,
+   "core": 169999778
   },
   {
    "chiefName": "Chaky",
@@ -372,7 +402,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1542,
-   "labyrinthRank": 29
+   "labyrinthRank": 29,
+   "troops": 476650500,
+   "troopsRank": 19,
+   "core": 219851785
   },
   {
    "chiefName": "Fight to the End",
@@ -384,7 +417,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1493,
-   "labyrinthRank": 46
+   "labyrinthRank": 46,
+   "troops": 508411371,
+   "troopsRank": 9,
+   "core": 180035658
   },
   {
    "chiefName": "Ragnar ~~071603",
@@ -396,7 +432,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1489,
-   "labyrinthRank": 47
+   "labyrinthRank": 47,
+   "troops": 480232035,
+   "troopsRank": 17,
+   "core": 181876084
   },
   {
    "chiefName": "Fionaᵛᵏʳ",
@@ -406,7 +445,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 507951778,
+   "troopsRank": 10,
+   "core": 137708707
   },
   {
    "chiefName": "Schnitzel Ninja",
@@ -418,7 +460,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1473,
-   "labyrinthRank": 61
+   "labyrinthRank": 61,
+   "troops": 439573344,
+   "troopsRank": 34,
+   "core": 194250032
   },
   {
    "chiefName": "Gin",
@@ -442,7 +487,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1451,
-   "labyrinthRank": 72
+   "labyrinthRank": 72,
+   "troops": 392085911,
+   "troopsRank": 63,
+   "core": 235262227
   },
   {
    "chiefName": "Shozzi9",
@@ -462,7 +510,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 446915974,
+   "troopsRank": 30,
+   "core": 173077483
   },
   {
    "chiefName": "Hnooᶜᵒ²",
@@ -472,7 +523,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 432389450,
+   "troopsRank": 40,
+   "core": 174376175
   },
   {
    "chiefName": "Micky",
@@ -484,7 +538,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1467,
-   "labyrinthRank": 65
+   "labyrinthRank": 65,
+   "troops": 423902290,
+   "troopsRank": 45,
+   "core": 175843492
   },
   {
    "chiefName": "huam31",
@@ -496,7 +553,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1404,
-   "labyrinthRank": 93
+   "labyrinthRank": 93,
+   "troops": 413900750,
+   "troopsRank": 49,
+   "core": 178710783
   },
   {
    "chiefName": "Ritnzgerbread",
@@ -508,7 +568,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1485,
-   "labyrinthRank": 50
+   "labyrinthRank": 50,
+   "troops": 406290004,
+   "troopsRank": 53,
+   "core": 184537709
   },
   {
    "chiefName": "3C Explorer",
@@ -520,7 +583,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1500,
-   "labyrinthRank": 42
+   "labyrinthRank": 42,
+   "troops": 370128146,
+   "troopsRank": 79,
+   "core": 203419339
   },
   {
    "chiefName": "ExChaos~",
@@ -532,7 +598,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1506,
-   "labyrinthRank": 40
+   "labyrinthRank": 40,
+   "troops": 399725712,
+   "troopsRank": 58,
+   "core": 172483804
   },
   {
    "chiefName": "DoomsTayxo",
@@ -544,7 +613,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1483,
-   "labyrinthRank": 52
+   "labyrinthRank": 52,
+   "troops": 391136215,
+   "troopsRank": 64,
+   "core": 177893132
   },
   {
    "chiefName": "Eggplant",
@@ -554,7 +626,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 412308835,
+   "troopsRank": 51,
+   "core": 153877182
   },
   {
    "chiefName": "TheGrimLemonᵛᵏʳ",
@@ -586,7 +661,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 437604289,
+   "troopsRank": 35,
+   "core": 121366305
   },
   {
    "chiefName": "Sassafras McGill",
@@ -620,7 +698,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1515,
-   "labyrinthRank": 35
+   "labyrinthRank": 35,
+   "troops": 382224752,
+   "troopsRank": 68,
+   "core": 164152873
   },
   {
    "chiefName": "ExChristmasBasti",
@@ -642,7 +723,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 381189870,
+   "troopsRank": 69,
+   "core": 151168606
   },
   {
    "chiefName": "Awesome & Merry",
@@ -708,7 +792,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 380881378,
+   "troopsRank": 70,
+   "core": 140696862
   },
   {
    "chiefName": "Lyne ᵛᵏʳ",
@@ -718,7 +805,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 376273335,
+   "troopsRank": 75,
+   "core": 144546445
   },
   {
    "chiefName": "Ranu",
@@ -752,7 +842,10 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 367292208,
+   "troopsRank": 81,
+   "core": 131708805
   },
   {
    "chiefName": "Fenerbahçe",
@@ -1284,7 +1377,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1702,
-   "labyrinthRank": 6
+   "labyrinthRank": 6,
+   "troops": 356174319,
+   "troopsRank": 97,
+   "core": 271043922
   },
   {
    "chiefName": "eneny",
@@ -1296,7 +1392,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1509,
-   "labyrinthRank": 37
+   "labyrinthRank": 37,
+   "troops": 358798480,
+   "troopsRank": 94,
+   "core": 162353992
   },
   {
    "chiefName": "༺GuGu༻",
@@ -1308,7 +1407,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1551,
-   "labyrinthRank": 24
+   "labyrinthRank": 24,
+   "troops": 473798416,
+   "troopsRank": 20,
+   "core": 213744884
   },
   {
    "chiefName": "Geyn12",
@@ -1320,7 +1422,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1556,
-   "labyrinthRank": 22
+   "labyrinthRank": 22,
+   "troops": 358943421,
+   "troopsRank": 93,
+   "core": 220328360
   },
   {
    "chiefName": "WARMachine",
@@ -1342,7 +1447,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1409,
-   "labyrinthRank": 91
+   "labyrinthRank": 91,
+   "troops": 355727451,
+   "troopsRank": 98,
+   "core": 158580541
   },
   {
    "chiefName": "Klaus",
@@ -1418,7 +1526,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1640,
-   "labyrinthRank": 7
+   "labyrinthRank": 7,
+   "troops": 575518995,
+   "troopsRank": 4,
+   "core": 238988281
   },
   {
    "chiefName": "Ced",
@@ -1430,7 +1541,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1734,
-   "labyrinthRank": 4
+   "labyrinthRank": 4,
+   "troops": 543367533,
+   "troopsRank": 5,
+   "core": 268281116
   },
   {
    "chiefName": "Stanga",
@@ -1440,7 +1554,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 504761657,
+   "troopsRank": 11,
+   "core": 154634587
   },
   {
    "chiefName": "Arwen",
@@ -1452,7 +1569,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1541,
-   "labyrinthRank": 30
+   "labyrinthRank": 30,
+   "troops": 436126141,
+   "troopsRank": 38,
+   "core": 213477285
   },
   {
    "chiefName": "Ketis",
@@ -1464,7 +1584,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1570,
-   "labyrinthRank": 19
+   "labyrinthRank": 19,
+   "troops": 354929571,
+   "troopsRank": 100,
+   "core": 251659212
   },
   {
    "chiefName": "FedeC",
@@ -1476,7 +1599,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1574,
-   "labyrinthRank": 17
+   "labyrinthRank": 17,
+   "troops": 365474000,
+   "troopsRank": 83,
+   "core": 237375813
   },
   {
    "chiefName": "Bad Santa Kloss",
@@ -1488,7 +1614,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1507,
-   "labyrinthRank": 38
+   "labyrinthRank": 38,
+   "troops": 398401547,
+   "troopsRank": 59,
+   "core": 193335882
   },
   {
    "chiefName": "Dziadek",
@@ -1500,7 +1629,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1397,
-   "labyrinthRank": 98
+   "labyrinthRank": 98,
+   "troops": 414288512,
+   "troopsRank": 48,
+   "core": 173801190
   },
   {
    "chiefName": "Tanmay",
@@ -1510,7 +1642,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 447694200,
+   "troopsRank": 29,
+   "core": 136415887
   },
   {
    "chiefName": "Indomitable",
@@ -1544,7 +1679,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 416224355,
+   "troopsRank": 46,
+   "core": 151285406
   },
   {
    "chiefName": "Edo",
@@ -1554,7 +1692,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 412503690,
+   "troopsRank": 50,
+   "core": 150201087
   },
   {
    "chiefName": "Hassikkome",
@@ -1566,7 +1707,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1489,
-   "labyrinthRank": 48
+   "labyrinthRank": 48,
+   "troops": 359741375,
+   "troopsRank": 88,
+   "core": 177961133
   },
   {
    "chiefName": "Pipeline",
@@ -1576,7 +1720,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 380847368,
+   "troopsRank": 71,
+   "core": 153543443
   },
   {
    "chiefName": "ThibThib",
@@ -1586,7 +1733,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 372267630,
+   "troopsRank": 77,
+   "core": 154384746
   },
   {
    "chiefName": "DÉiMOS",
@@ -1608,7 +1758,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 361187970,
+   "troopsRank": 86,
+   "core": 156655305
   },
   {
    "chiefName": "Jumbo Joe",
@@ -2268,7 +2421,10 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 402733556,
+   "troopsRank": 55,
+   "core": 127805008
   },
   {
    "chiefName": "乙月｜ル",
@@ -2300,7 +2456,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1478,
-   "labyrinthRank": 58
+   "labyrinthRank": 58,
+   "troops": 465223795,
+   "troopsRank": 23,
+   "core": 186020716
   },
   {
    "chiefName": "一翦寒梅 BPlum",
@@ -2312,7 +2471,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1859,
-   "labyrinthRank": 1
+   "labyrinthRank": 1,
+   "troops": 584853968,
+   "troopsRank": 3,
+   "core": 425463730
   },
   {
    "chiefName": "卡卡～kaka",
@@ -2324,7 +2486,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1599,
-   "labyrinthRank": 14
+   "labyrinthRank": 14,
+   "troops": 452750436,
+   "troopsRank": 27,
+   "core": 238269284
   },
   {
    "chiefName": "Zephon",
@@ -2336,7 +2501,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1547,
-   "labyrinthRank": 28
+   "labyrinthRank": 28,
+   "troops": 473438800,
+   "troopsRank": 21,
+   "core": 195608499
   },
   {
    "chiefName": "肛莖戀精速濕DK",
@@ -2348,7 +2516,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1526,
-   "labyrinthRank": 34
+   "labyrinthRank": 34,
+   "troops": 453223751,
+   "troopsRank": 26,
+   "core": 204984082
   },
   {
    "chiefName": "陳平安 Ping an",
@@ -2360,7 +2531,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1455,
-   "labyrinthRank": 69
+   "labyrinthRank": 69,
+   "troops": 501504425,
+   "troopsRank": 12,
+   "core": 146544462
   },
   {
    "chiefName": "倉之鼠",
@@ -2370,7 +2544,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 436626039,
+   "troopsRank": 37,
+   "core": 140779698
   },
   {
    "chiefName": "ZeroTseng",
@@ -2382,7 +2559,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1513,
-   "labyrinthRank": 36
+   "labyrinthRank": 36,
+   "troops": 376827166,
+   "troopsRank": 74,
+   "core": 194590425
   },
   {
    "chiefName": "SHooWৎ୭",
@@ -2402,7 +2582,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 400269100,
+   "troopsRank": 56,
+   "core": 116546863
   },
   {
    "chiefName": "藍莓 BBerry",
@@ -2446,7 +2629,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1479,
-   "labyrinthRank": 57
+   "labyrinthRank": 57,
+   "troops": 530425173,
+   "troopsRank": 6,
+   "core": 161058732
   },
   {
    "chiefName": "雲舞飛揚",
@@ -2458,7 +2644,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1470,
-   "labyrinthRank": 62
+   "labyrinthRank": 62,
+   "troops": 496134280,
+   "troopsRank": 15,
+   "core": 174303165
   },
   {
    "chiefName": "山城大支老",
@@ -2470,7 +2659,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1617,
-   "labyrinthRank": 11
+   "labyrinthRank": 11,
+   "troops": 428345415,
+   "troopsRank": 42,
+   "core": 225581944
   },
   {
    "chiefName": "唐伯虎點秋香Weiss",
@@ -2480,7 +2672,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 471980892,
+   "troopsRank": 22,
+   "core": 171002565
   },
   {
    "chiefName": "龍舞君",
@@ -2490,7 +2685,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 436783438,
+   "troopsRank": 36,
+   "core": 163823335
   },
   {
    "chiefName": "SEVEN73",
@@ -2502,7 +2700,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1469,
-   "labyrinthRank": 63
+   "labyrinthRank": 63,
+   "troops": 405195885,
+   "troopsRank": 54,
+   "core": 172842283
   },
   {
    "chiefName": "甲骨文Oracle",
@@ -2514,7 +2715,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1428,
-   "labyrinthRank": 87
+   "labyrinthRank": 87,
+   "troops": 359028052,
+   "troopsRank": 92,
+   "core": 215943298
   },
   {
    "chiefName": "H2O 烤麻糬",
@@ -2526,7 +2730,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1574,
-   "labyrinthRank": 18
+   "labyrinthRank": 18,
+   "troops": 360346910,
+   "troopsRank": 87,
+   "core": 208508818
   },
   {
    "chiefName": "Dharma 咖啡",
@@ -2536,7 +2743,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 358053775,
+   "troopsRank": 95,
+   "core": 203408988
   },
   {
    "chiefName": "ᴜᴛᴏᴘɪᴀ",
@@ -2558,7 +2768,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 386747162,
+   "troopsRank": 65,
+   "core": 163302212
   },
   {
    "chiefName": "半生勿勿兩手空空",
@@ -2568,7 +2781,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 384064564,
+   "troopsRank": 66,
+   "core": 154530244
   },
   {
    "chiefName": "頹廢007＾___＾_｝",
@@ -2578,7 +2794,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 355430100,
+   "troopsRank": 99,
+   "core": 169099167
   },
   {
    "chiefName": "憂鬱blue_0o0_",
@@ -2598,7 +2817,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 359406090,
+   "troopsRank": 91,
+   "core": 163360551
   },
   {
    "chiefName": "語sin",
@@ -2610,7 +2832,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1414,
-   "labyrinthRank": 89
+   "labyrinthRank": 89,
+   "troops": 371173296,
+   "troopsRank": 78,
+   "core": 150972060
   },
   {
    "chiefName": "AA乃奶",
@@ -2630,7 +2855,10 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 364435440,
+   "troopsRank": 84,
+   "core": 145107364
   },
   {
    "chiefName": "弱弱弱不辣幾",
@@ -3256,7 +3484,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1576,
-   "labyrinthRank": 16
+   "labyrinthRank": 16,
+   "troops": 449125597,
+   "troopsRank": 28,
+   "core": 238465958
   },
   {
    "chiefName": "S a s s y",
@@ -3266,7 +3497,10 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 498763865,
+   "troopsRank": 13,
+   "core": 179394042
   },
   {
    "chiefName": "Siren Katt",
@@ -3278,7 +3512,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1429,
-   "labyrinthRank": 85
+   "labyrinthRank": 85,
+   "troops": 460545925,
+   "troopsRank": 25,
+   "core": 164920528
   },
   {
    "chiefName": "Nibbler",
@@ -3290,7 +3527,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1554,
-   "labyrinthRank": 23
+   "labyrinthRank": 23,
+   "troops": 399963843,
+   "troopsRank": 57,
+   "core": 219949473
   },
   {
    "chiefName": "ᥫ᭡ Mai",
@@ -3302,7 +3542,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1484,
-   "labyrinthRank": 51
+   "labyrinthRank": 51,
+   "troops": 428816565,
+   "troopsRank": 41,
+   "core": 174967978
   },
   {
    "chiefName": "GHØSTFΔCĒ",
@@ -3314,7 +3557,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1398,
-   "labyrinthRank": 96
+   "labyrinthRank": 96,
+   "troops": 443038620,
+   "troopsRank": 31,
+   "core": 155881771
   },
   {
    "chiefName": "Interstellar",
@@ -3326,7 +3572,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1541,
-   "labyrinthRank": 31
+   "labyrinthRank": 31,
+   "troops": 363038763,
+   "troopsRank": 85,
+   "core": 211390930
   },
   {
    "chiefName": "Awares",
@@ -3338,7 +3587,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1533,
-   "labyrinthRank": 32
+   "labyrinthRank": 32,
+   "troops": 358029131,
+   "troopsRank": 96,
+   "core": 192494849
   },
   {
    "chiefName": "Ananas",
@@ -3348,7 +3600,10 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 394231542,
+   "troopsRank": 62,
+   "core": 135317712
   },
   {
    "chiefName": "Ananas Comosus",
@@ -3370,7 +3625,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1568,
-   "labyrinthRank": 21
+   "labyrinthRank": 21,
+   "troops": 587190878,
+   "troopsRank": 2,
+   "core": 211256294
   },
   {
    "chiefName": "Chytras ᴬᴺᴸ",
@@ -3382,7 +3640,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1617,
-   "labyrinthRank": 12
+   "labyrinthRank": 12,
+   "troops": 435356055,
+   "troopsRank": 39,
+   "core": 239586194
   },
   {
    "chiefName": "LE RAT CANAM",
@@ -3394,7 +3655,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1449,
-   "labyrinthRank": 75
+   "labyrinthRank": 75,
+   "troops": 442847275,
+   "troopsRank": 32,
+   "core": 181187662
   },
   {
    "chiefName": "Greys",
@@ -3404,7 +3668,10 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 428126620,
+   "troopsRank": 43,
+   "core": 155805560
   },
   {
    "chiefName": "Fangs of Maple",
@@ -3416,7 +3683,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1461,
-   "labyrinthRank": 68
+   "labyrinthRank": 68,
+   "troops": 375979975,
+   "troopsRank": 76,
+   "core": 190722772
   },
   {
    "chiefName": "Leoder",
@@ -4244,7 +4514,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1550,
-   "labyrinthRank": 25
+   "labyrinthRank": 25,
+   "troops": 461827686,
+   "troopsRank": 24,
+   "core": 200850845
   },
   {
    "chiefName": "Fine",
@@ -4256,7 +4529,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1396,
-   "labyrinthRank": 99
+   "labyrinthRank": 99,
+   "troops": 377703818,
+   "troopsRank": 73,
+   "core": 186280599
   },
   {
    "chiefName": "小卡卡～Kaka",
@@ -4278,7 +4554,10 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 369950470,
+   "troopsRank": 80,
+   "core": 157655399
   },
   {
    "chiefName": "蕭告 crazydog",
@@ -4288,7 +4567,10 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 359449067,
+   "troopsRank": 90,
+   "core": 158305944
   },
   {
    "chiefName": "櫻桃蘿蔔",
@@ -4940,7 +5222,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1465,
-   "labyrinthRank": 67
+   "labyrinthRank": 67,
+   "troops": 497497707,
+   "troopsRank": 14,
+   "core": 201561003
   },
   {
    "chiefName": "Aurora_",
@@ -4974,7 +5259,10 @@
    "state": "3178",
    "date": "2026.12.26",
    "labyrinth": 1433,
-   "labyrinthRank": 83
+   "labyrinthRank": 83,
+   "troops": 427592915,
+   "troopsRank": 44,
+   "core": 168069490
   },
   {
    "chiefName": "《●Zevs●》",
@@ -4984,7 +5272,10 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 379811730,
+   "troopsRank": 72,
+   "core": 156616231
   },
   {
    "chiefName": "Abu Hamed",
@@ -5526,7 +5817,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1948,
-   "labyrinthRank": 1
+   "labyrinthRank": 1,
+   "troops": 677169708,
+   "troopsRank": 1,
+   "core": 418831641
   },
   {
    "chiefName": "Heartstriker",
@@ -5538,7 +5832,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1744,
-   "labyrinthRank": 2
+   "labyrinthRank": 2,
+   "troops": 382173075,
+   "troopsRank": 18,
+   "core": 311939532
   },
   {
    "chiefName": "AllHailNANA",
@@ -5550,7 +5847,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1640,
-   "labyrinthRank": 5
+   "labyrinthRank": 5,
+   "troops": 389340360,
+   "troopsRank": 14,
+   "core": 221949631
   },
   {
    "chiefName": "BadAssSnoop",
@@ -5562,7 +5862,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1618,
-   "labyrinthRank": 6
+   "labyrinthRank": 6,
+   "troops": 357370059,
+   "troopsRank": 26,
+   "core": 242659704
   },
   {
    "chiefName": "BadAssNANA",
@@ -5574,7 +5877,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1458,
-   "labyrinthRank": 17
+   "labyrinthRank": 17,
+   "troops": 373530765,
+   "troopsRank": 21,
+   "core": 171099845
   },
   {
    "chiefName": "ⓋⒶⒹⒺⓇ",
@@ -5586,7 +5892,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1469,
-   "labyrinthRank": 14
+   "labyrinthRank": 14,
+   "troops": 318089716,
+   "troopsRank": 36,
+   "core": 160488985
   },
   {
    "chiefName": "Dirty Harry",
@@ -5598,7 +5907,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1305,
-   "labyrinthRank": 34
+   "labyrinthRank": 34,
+   "troops": 322708225,
+   "troopsRank": 34,
+   "core": 151334352
   },
   {
    "chiefName": "Scully",
@@ -5610,7 +5922,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1446,
-   "labyrinthRank": 18
+   "labyrinthRank": 18,
+   "troops": 256726414,
+   "troopsRank": 56,
+   "core": 166021685
   },
   {
    "chiefName": "Morrigan",
@@ -5622,7 +5937,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1329,
-   "labyrinthRank": 33
+   "labyrinthRank": 33,
+   "troops": 276612050,
+   "troopsRank": 51,
+   "core": 141645321
   },
   {
    "chiefName": "Emergency R5",
@@ -5644,7 +5962,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1295,
-   "labyrinthRank": 36
+   "labyrinthRank": 36,
+   "troops": 603580345,
+   "troopsRank": 2,
+   "core": 159346489
   },
   {
    "chiefName": "香水lily 壹陸捌",
@@ -5656,7 +5977,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1335,
-   "labyrinthRank": 32
+   "labyrinthRank": 32,
+   "troops": 487796018,
+   "troopsRank": 4,
+   "core": 183798727
   },
   {
    "chiefName": "저승사자",
@@ -5668,7 +5992,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1514,
-   "labyrinthRank": 8
+   "labyrinthRank": 8,
+   "troops": 473018197,
+   "troopsRank": 5,
+   "core": 193914165
   },
   {
    "chiefName": "New7",
@@ -5680,7 +6007,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1408,
-   "labyrinthRank": 22
+   "labyrinthRank": 22,
+   "troops": 506414980,
+   "troopsRank": 3,
+   "core": 160337992
   },
   {
    "chiefName": "May~",
@@ -5692,7 +6022,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1504,
-   "labyrinthRank": 9
+   "labyrinthRank": 9,
+   "troops": 437748007,
+   "troopsRank": 7,
+   "core": 183055128
   },
   {
    "chiefName": "菈菈lala",
@@ -5704,7 +6037,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1349,
-   "labyrinthRank": 30
+   "labyrinthRank": 30,
+   "troops": 441920865,
+   "troopsRank": 6,
+   "core": 150971986
   },
   {
    "chiefName": "藍天白雲sky",
@@ -5716,7 +6052,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1399,
-   "labyrinthRank": 23
+   "labyrinthRank": 23,
+   "troops": 406159725,
+   "troopsRank": 10,
+   "core": 182341125
   },
   {
    "chiefName": "Mictlan",
@@ -5728,7 +6067,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1375,
-   "labyrinthRank": 26
+   "labyrinthRank": 26,
+   "troops": 386508202,
+   "troopsRank": 15,
+   "core": 184935403
   },
   {
    "chiefName": "Coqzaq ˡᵘˣ",
@@ -5740,7 +6082,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1164,
-   "labyrinthRank": 68
+   "labyrinthRank": 68,
+   "troops": 399303511,
+   "troopsRank": 12,
+   "core": 169106740
   },
   {
    "chiefName": "PTR",
@@ -5752,7 +6097,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1434,
-   "labyrinthRank": 19
+   "labyrinthRank": 19,
+   "troops": 395567097,
+   "troopsRank": 13,
+   "core": 169650382
   },
   {
    "chiefName": "Tiger k●●n",
@@ -5764,7 +6112,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1466,
-   "labyrinthRank": 15
+   "labyrinthRank": 15,
+   "troops": 384024970,
+   "troopsRank": 17,
+   "core": 172268078
   },
   {
    "chiefName": "Hasan Koca",
@@ -5776,7 +6127,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1238,
-   "labyrinthRank": 48
+   "labyrinthRank": 48,
+   "troops": 401670686,
+   "troopsRank": 11,
+   "core": 149906563
   },
   {
    "chiefName": "Arwenོ",
@@ -5788,7 +6142,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1691,
-   "labyrinthRank": 4
+   "labyrinthRank": 4,
+   "troops": 277519161,
+   "troopsRank": 49,
+   "core": 251676327
   },
   {
    "chiefName": "Kaido Winchester",
@@ -5800,7 +6157,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1222,
-   "labyrinthRank": 51
+   "labyrinthRank": 51,
+   "troops": 361244710,
+   "troopsRank": 23,
+   "core": 153229316
   },
   {
    "chiefName": "Vênus Akira",
@@ -5812,7 +6172,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1116,
-   "labyrinthRank": 87
+   "labyrinthRank": 87,
+   "troops": 357547430,
+   "troopsRank": 25,
+   "core": 141219196
   },
   {
    "chiefName": "Queen of Dragons",
@@ -5824,7 +6187,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1349,
-   "labyrinthRank": 31
+   "labyrinthRank": 31,
+   "troops": 346898980,
+   "troopsRank": 28,
+   "core": 148757907
   },
   {
    "chiefName": "A11C22L",
@@ -5836,7 +6202,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1205,
-   "labyrinthRank": 57
+   "labyrinthRank": 57,
+   "troops": 349076054,
+   "troopsRank": 27,
+   "core": 144390112
   },
   {
    "chiefName": "monss",
@@ -5848,7 +6217,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1379,
-   "labyrinthRank": 24
+   "labyrinthRank": 24,
+   "troops": 337631570,
+   "troopsRank": 31,
+   "core": 154658374
   },
   {
    "chiefName": "ⓜⓞⓗⓐⓜⓜⓔⓓ",
@@ -5860,7 +6232,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1378,
-   "labyrinthRank": 25
+   "labyrinthRank": 25,
+   "troops": 254968990,
+   "troopsRank": 58,
+   "core": 228496976
   },
   {
    "chiefName": "sanad",
@@ -5872,7 +6247,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1362,
-   "labyrinthRank": 29
+   "labyrinthRank": 29,
+   "troops": 306321552,
+   "troopsRank": 40,
+   "core": 166530467
   },
   {
    "chiefName": "Protonite",
@@ -5884,7 +6262,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1232,
-   "labyrinthRank": 50
+   "labyrinthRank": 50,
+   "troops": 285525580,
+   "troopsRank": 48,
+   "core": 155031335
   },
   {
    "chiefName": "Tuor",
@@ -5896,7 +6277,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1296,
-   "labyrinthRank": 35
+   "labyrinthRank": 35,
+   "troops": 288789415,
+   "troopsRank": 46,
+   "core": 148111550
   },
   {
    "chiefName": "\"WOW\"SIRYA\"",
@@ -5906,7 +6290,10 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 267289965,
+   "troopsRank": 52,
+   "core": 155433144
   },
   {
    "chiefName": "Pano",
@@ -5918,7 +6305,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1371,
-   "labyrinthRank": 27
+   "labyrinthRank": 27,
+   "troops": 267219880,
+   "troopsRank": 53,
+   "core": 148922325
   },
   {
    "chiefName": "오늘까지만한다",
@@ -5928,7 +6318,10 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 250124102,
+   "troopsRank": 62,
+   "core": 154913997
   },
   {
    "chiefName": "Cheng 1006",
@@ -5938,7 +6331,10 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 277173829,
+   "troopsRank": 50,
+   "core": 127187862
   },
   {
    "chiefName": "Monkers",
@@ -5950,7 +6346,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1207,
-   "labyrinthRank": 55
+   "labyrinthRank": 55,
+   "troops": 260440982,
+   "troopsRank": 55,
+   "core": 131341528
   },
   {
    "chiefName": "Das Frech",
@@ -5962,7 +6361,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1143,
-   "labyrinthRank": 77
+   "labyrinthRank": 77,
+   "troops": 251331980,
+   "troopsRank": 61,
+   "core": 140410937
   },
   {
    "chiefName": "Enesˡˢᵗ",
@@ -5974,7 +6376,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1242,
-   "labyrinthRank": 46
+   "labyrinthRank": 46,
+   "troops": 245151130,
+   "troopsRank": 66,
+   "core": 145101712
   },
   {
    "chiefName": "Solo Leveling",
@@ -5986,7 +6391,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1129,
-   "labyrinthRank": 83
+   "labyrinthRank": 83,
+   "troops": 231729410,
+   "troopsRank": 71,
+   "core": 144566284
   },
   {
    "chiefName": "Giranimo",
@@ -5998,7 +6406,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1137,
-   "labyrinthRank": 81
+   "labyrinthRank": 81,
+   "troops": 254472976,
+   "troopsRank": 59,
+   "core": 116097747
   },
   {
    "chiefName": "Rosiane",
@@ -6010,7 +6421,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1109,
-   "labyrinthRank": 91
+   "labyrinthRank": 91,
+   "troops": 239456880,
+   "troopsRank": 69,
+   "core": 128809449
   },
   {
    "chiefName": "& Princess &",
@@ -6022,7 +6436,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1291,
-   "labyrinthRank": 37
+   "labyrinthRank": 37,
+   "troops": 241458870,
+   "troopsRank": 67,
+   "core": 125230272
   },
   {
    "chiefName": "Farinel",
@@ -6034,7 +6451,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1159,
-   "labyrinthRank": 70
+   "labyrinthRank": 70,
+   "troops": 217514216,
+   "troopsRank": 80,
+   "core": 140998055
   },
   {
    "chiefName": "glod",
@@ -6046,7 +6466,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1089,
-   "labyrinthRank": 100
+   "labyrinthRank": 100,
+   "troops": 223232732,
+   "troopsRank": 75,
+   "core": 133013102
   },
   {
    "chiefName": "GREAT 1453 EAGLE",
@@ -6068,7 +6491,10 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 245467298,
+   "troopsRank": 65,
+   "core": 106821140
   },
   {
    "chiefName": "joselu",
@@ -6088,7 +6514,10 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 211808793,
+   "troopsRank": 83,
+   "core": 110034085
   },
   {
    "chiefName": "TEMUR",
@@ -6124,7 +6553,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1110,
-   "labyrinthRank": 90
+   "labyrinthRank": 90,
+   "troops": 203254920,
+   "troopsRank": 90,
+   "core": 100276780
   },
   {
    "chiefName": "Eleine",
@@ -6188,7 +6620,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1268,
-   "labyrinthRank": 40
+   "labyrinthRank": 40,
+   "troops": 361240395,
+   "troopsRank": 24,
+   "core": 144976986
   },
   {
    "chiefName": "DimaSpartak",
@@ -6200,7 +6635,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1239,
-   "labyrinthRank": 47
+   "labyrinthRank": 47,
+   "troops": 312337400,
+   "troopsRank": 38,
+   "core": 140932017
   },
   {
    "chiefName": "33MeRSin38",
@@ -6212,7 +6650,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1171,
-   "labyrinthRank": 65
+   "labyrinthRank": 65,
+   "troops": 302609576,
+   "troopsRank": 43,
+   "core": 142291878
   },
   {
    "chiefName": "Kafka",
@@ -6222,7 +6663,10 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 249662192,
+   "troopsRank": 63,
+   "core": 111128415
   },
   {
    "chiefName": "DeepI3lue",
@@ -6234,7 +6678,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1222,
-   "labyrinthRank": 52
+   "labyrinthRank": 52,
+   "troops": 219361148,
+   "troopsRank": 77,
+   "core": 136445166
   },
   {
    "chiefName": "Denhuesos",
@@ -6246,7 +6693,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1103,
-   "labyrinthRank": 95
+   "labyrinthRank": 95,
+   "troops": 230929352,
+   "troopsRank": 72,
+   "core": 116292596
   },
   {
    "chiefName": "F&A",
@@ -6256,7 +6706,10 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 203068408,
+   "troopsRank": 91,
+   "core": 132106246
   },
   {
    "chiefName": "vankotka",
@@ -6514,7 +6967,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1585,
-   "labyrinthRank": 7
+   "labyrinthRank": 7,
+   "troops": 299058928,
+   "troopsRank": 44,
+   "core": 249959060
   },
   {
    "chiefName": "Bernaugirl",
@@ -6626,7 +7082,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1469,
-   "labyrinthRank": 13
+   "labyrinthRank": 13,
+   "troops": 437140900,
+   "troopsRank": 8,
+   "core": 163452512
   },
   {
    "chiefName": "Si࿐Ꭾ",
@@ -6638,7 +7097,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1470,
-   "labyrinthRank": 11
+   "labyrinthRank": 11,
+   "troops": 362024100,
+   "troopsRank": 22,
+   "core": 193913774
   },
   {
    "chiefName": "Duck the halls",
@@ -6650,7 +7112,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1477,
-   "labyrinthRank": 10
+   "labyrinthRank": 10,
+   "troops": 373795110,
+   "troopsRank": 20,
+   "core": 167053077
   },
   {
    "chiefName": "◇ Merry Mia ◇",
@@ -6662,7 +7127,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1236,
-   "labyrinthRank": 49
+   "labyrinthRank": 49,
+   "troops": 380125342,
+   "troopsRank": 19,
+   "core": 160648545
   },
   {
    "chiefName": "LilWick",
@@ -6704,7 +7172,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1365,
-   "labyrinthRank": 28
+   "labyrinthRank": 28,
+   "troops": 412613820,
+   "troopsRank": 9,
+   "core": 170799082
   },
   {
    "chiefName": "Notorious Baggie",
@@ -6716,7 +7187,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1466,
-   "labyrinthRank": 16
+   "labyrinthRank": 16,
+   "troops": 384210605,
+   "troopsRank": 16,
+   "core": 181778510
   },
   {
    "chiefName": "Franky",
@@ -6728,7 +7202,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1412,
-   "labyrinthRank": 21
+   "labyrinthRank": 21,
+   "troops": 325001314,
+   "troopsRank": 32,
+   "core": 169755674
   },
   {
    "chiefName": "Iñigo",
@@ -6752,7 +7229,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1271,
-   "labyrinthRank": 39
+   "labyrinthRank": 39,
+   "troops": 307920140,
+   "troopsRank": 39,
+   "core": 149853613
   },
   {
    "chiefName": "papatya",
@@ -6762,7 +7242,10 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 321001981,
+   "troopsRank": 35,
+   "core": 132352592
   },
   {
    "chiefName": "Maciek",
@@ -6774,7 +7257,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1167,
-   "labyrinthRank": 67
+   "labyrinthRank": 67,
+   "troops": 305555610,
+   "troopsRank": 41,
+   "core": 146167896
   },
   {
    "chiefName": "Krystal_",
@@ -6786,7 +7272,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1158,
-   "labyrinthRank": 71
+   "labyrinthRank": 71,
+   "troops": 305442544,
+   "troopsRank": 42,
+   "core": 104902176
   },
   {
    "chiefName": "LorD°PrAxiS",
@@ -6798,7 +7287,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1245,
-   "labyrinthRank": 44
+   "labyrinthRank": 44,
+   "troops": 263254331,
+   "troopsRank": 54,
+   "core": 138370350
   },
   {
    "chiefName": "topsan",
@@ -6810,7 +7302,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1121,
-   "labyrinthRank": 86
+   "labyrinthRank": 86,
+   "troops": 251763906,
+   "troopsRank": 60,
+   "core": 137581088
   },
   {
    "chiefName": "LordManos",
@@ -6822,7 +7317,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1151,
-   "labyrinthRank": 75
+   "labyrinthRank": 75,
+   "troops": 217924839,
+   "troopsRank": 78,
+   "core": 141602206
   },
   {
    "chiefName": "Cj_crocz",
@@ -6842,7 +7340,10 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 237573478,
+   "troopsRank": 70,
+   "core": 113744382
   },
   {
    "chiefName": "CatInSky",
@@ -6854,7 +7355,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1169,
-   "labyrinthRank": 66
+   "labyrinthRank": 66,
+   "troops": 206133662,
+   "troopsRank": 88,
+   "core": 133894688
   },
   {
    "chiefName": "ɥɐᴉǝɯɐɾ",
@@ -6866,7 +7370,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1143,
-   "labyrinthRank": 76
+   "labyrinthRank": 76,
+   "troops": 206362062,
+   "troopsRank": 87,
+   "core": 124032621
   },
   {
    "chiefName": "Ted Bennett",
@@ -6876,7 +7383,10 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 207304656,
+   "troopsRank": 85,
+   "core": 118884798
   },
   {
    "chiefName": "Rina Ri",
@@ -6888,7 +7398,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1114,
-   "labyrinthRank": 89
+   "labyrinthRank": 89,
+   "troops": 206610768,
+   "troopsRank": 86,
+   "core": 115026090
   },
   {
    "chiefName": "pearydo",
@@ -6918,7 +7431,10 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 201336250,
+   "troopsRank": 94,
+   "core": 99681234
   },
   {
    "chiefName": "Canoon",
@@ -7234,7 +7750,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1256,
-   "labyrinthRank": 42
+   "labyrinthRank": 42,
+   "troops": 240703380,
+   "troopsRank": 68,
+   "core": 157093950
   },
   {
    "chiefName": "السفير VIP",
@@ -7246,7 +7765,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1692,
-   "labyrinthRank": 3
+   "labyrinthRank": 3,
+   "troops": 247099406,
+   "troopsRank": 64,
+   "core": 252084474
   },
   {
    "chiefName": "Lord in",
@@ -7258,7 +7780,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1116,
-   "labyrinthRank": 88
+   "labyrinthRank": 88,
+   "troops": 318039596,
+   "troopsRank": 37,
+   "core": 146945892
   },
   {
    "chiefName": "lordkris",
@@ -7270,7 +7795,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1139,
-   "labyrinthRank": 78
+   "labyrinthRank": 78,
+   "troops": 201657549,
+   "troopsRank": 92,
+   "core": 134993702
   },
   {
    "chiefName": "Archie_Toruń",
@@ -7282,7 +7810,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1106,
-   "labyrinthRank": 93
+   "labyrinthRank": 93,
+   "troops": 201018190,
+   "troopsRank": 95,
+   "core": 128150480
   },
   {
    "chiefName": "TurkmenEmperor",
@@ -7292,7 +7823,10 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 199224210,
+   "troopsRank": 96,
+   "core": 121419165
   },
   {
    "chiefName": "stellar",
@@ -7366,7 +7900,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1171,
-   "labyrinthRank": 64
+   "labyrinthRank": 64,
+   "troops": 287637095,
+   "troopsRank": 47,
+   "core": 138180031
   },
   {
    "chiefName": "Mafon89",
@@ -7376,7 +7913,10 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 292990803,
+   "troopsRank": 45,
+   "core": 126410856
   },
   {
    "chiefName": "OP_Zoro",
@@ -7386,7 +7926,10 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 217785051,
+   "troopsRank": 79,
+   "core": 110253312
   },
   {
    "chiefName": "King Joe",
@@ -7396,7 +7939,10 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 195923702,
+   "troopsRank": 99,
+   "core": 115550518
   },
   {
    "chiefName": "KHAN KINGDOM 7",
@@ -7416,7 +7962,10 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 224475710,
+   "troopsRank": 73,
+   "core": 73434073
   },
   {
    "chiefName": "Noeh_Malik25",
@@ -7742,7 +8291,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1089,
-   "labyrinthRank": 99
+   "labyrinthRank": 99,
+   "troops": 338981993,
+   "troopsRank": 30,
+   "core": 149005841
   },
   {
    "chiefName": "Maddox",
@@ -7754,7 +8306,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1154,
-   "labyrinthRank": 73
+   "labyrinthRank": 73,
+   "troops": 324122469,
+   "troopsRank": 33,
+   "core": 134256866
   },
   {
    "chiefName": "Mandy",
@@ -7796,7 +8351,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1205,
-   "labyrinthRank": 56
+   "labyrinthRank": 56,
+   "troops": 224378718,
+   "troopsRank": 74,
+   "core": 144040814
   },
   {
    "chiefName": "Door桑",
@@ -7808,7 +8366,10 @@
    "state": "3187",
    "date": "2026.12.26",
    "labyrinth": 1250,
-   "labyrinthRank": 43
+   "labyrinthRank": 43,
+   "troops": 201444225,
+   "troopsRank": 93,
+   "core": 161920085
   },
   {
    "chiefName": "Vioolletha",
@@ -8378,7 +8939,10 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 206099088,
+   "troopsRank": 89,
+   "core": 117785118
   },
   {
    "chiefName": "Angel633",
@@ -8388,7 +8952,10 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
-   "date": "2026.12.26"
+   "date": "2026.12.26",
+   "troops": 221534339,
+   "troopsRank": 76,
+   "core": 99882117
   },
   {
    "chiefName": "Harmony Harmony",

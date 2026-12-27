@@ -5,7 +5,7 @@ Same spec as the interactive chart on the site, emitted as the high-resolution
 PNG chart.md asks for. Input is the extracted snapshot JSON — never the
 screenshots.
 
-Usage: python3 tools/render_chart.py <date> [state] [-m power|labyrinth] [-o out.png]
+Usage: python3 tools/render_chart.py <date> [state] [-m power|labyrinth|core] [-o out.png]
 """
 import argparse
 import json
@@ -46,9 +46,9 @@ def plain(value: float, _pos: int) -> str:
     return f"{value:,.0f}"
 
 
-# The two things a chart can be about. Power is on every player; the Labyrinth
-# score is only on the players who made their state's top 100, so a chart of it
-# covers a subset and says so.
+# The things a chart can be about. Power is on every player; the Labyrinth
+# score and core power (power minus troop power) are only on each state's top
+# 100 for that board, so a chart of either covers a subset and says so.
 METRICS = {
     "power": {
         "key": "power", "label": "Power", "bucket": 25_000_000,
@@ -61,6 +61,15 @@ METRICS = {
         "bucket_word": "50-stage", "y_step": 5_000, "from_zero": False,
         "tick": plain, "axis": lambda v: f"{v:,.0f}",
         "bucket_label": lambda b: f"{int(b):,}",
+        "count_word": "ranked",
+    },
+    # Power minus troop power, known only for each state's top 100 by troops.
+    "core": {
+        "key": "core", "label": "Core Power", "bucket": 25_000_000,
+        "bucket_word": "25M", "y_step": 50_000_000, "from_zero": True,
+        "tick": billions, "axis": lambda v: f"{v / 1e9:.2f}B",
+        "bucket_label": lambda b: f"{int(b / 1e6)}m",
+        "count_word": "with troop data",
     },
 }
 
@@ -127,7 +136,7 @@ def main() -> None:
             ax.bar(range(len(buckets)), vals, bottom=bottom, color=COLORS[rank], width=0.86)
             bottom += vals
 
-        ranked = "" if args.metric == "power" else f"  ({counts[label]} ranked)"
+        ranked = f"  ({counts[label]} {M['count_word']})" if M.get("count_word") else ""
         ax.set_title(
             f"{label} — Total: {M['axis'](totals[label])}{ranked}",
             color="white", fontsize=18, pad=18,

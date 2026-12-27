@@ -465,6 +465,50 @@ def load_labyrinth(roster_dir: Path, state: str) -> list[dict]:
     return out
 
 
+def load_troops(roster_dir: Path, state: str) -> list[dict]:
+    """Read one state's Troops Power board (top 100), if it was captured.
+
+    Rows are rank<TAB>allianceTag<TAB>chiefName<TAB>troopPower, the same shape
+    as the Labyrinth board, with tag "-" for chiefs in no alliance.
+    """
+    f = roster_dir / f"{state}_troops.tsv"
+    if not f.exists():
+        return []
+    out = []
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        rank, tag, name, troops = line.split("\t")
+        out.append({"rank": int(rank), "allianceTag": tag, "chiefName": name,
+                    "troops": int(troops.replace(",", ""))})
+    return out
+
+
+def attach_troops(players: list[dict], board: list[dict], state: str) -> dict:
+    """Join troop power onto the roster by (alliance tag, chief name), and derive
+    core power = power - troop power: what the account is worth with its army
+    taken away (heroes, gear, pets, research, buildings, chief gear)."""
+    tracked = {p["allianceTag"] for p in players}
+    by_key: dict[tuple[str, str], list[dict]] = {}
+    for p in players:
+        by_key.setdefault((p["allianceTag"], p["chiefName"]), []).append(p)
+    stats = {"matched": 0, "untracked": 0, "unmatched": []}
+    for e in board:
+        key = (e["allianceTag"], e["chiefName"])
+        if e["allianceTag"] not in tracked:
+            stats["untracked"] += 1
+            continue
+        if len(by_key.get(key, [])) != 1:
+            stats["unmatched"].append(f"{state} [{key[0]}]{key[1]}")
+            continue
+        pl = by_key[key][0]
+        pl["troops"] = e["troops"]
+        pl["troopsRank"] = e["rank"]
+        pl["core"] = pl["power"] - e["troops"]
+        stats["matched"] += 1
+    return stats
+
+
 def attach_labyrinth(players: list[dict], board: list[dict], state: str) -> dict:
     """Join leaderboard scores onto the roster by (alliance tag, chief name).
 
@@ -604,6 +648,14 @@ def main() -> None:
         stats = attach_labyrinth([p for p in players if p["state"] == st], board, st)
         lab_stats.append((st, stats))
 
+    troop_stats = []
+    for st in states:
+        board = load_troops(roster_dir, st)
+        if board:
+            troop_stats.append(
+                (st, attach_troops([p for p in players if p["state"] == st], board, st))
+            )
+
     snapshot = {
         "date": date,
         "states": states,
@@ -639,6 +691,11 @@ def main() -> None:
     for a in alliances:
         if a.get("partial"):
             print(f"  PARTIAL {a['key']}: {a['partialNote']}")
+    for st, stats in troop_stats:
+        print(f"  troops {st}: {stats['matched']} joined (core power set), "
+              f"{stats['untracked']} in untracked alliances")
+        for u in stats["unmatched"]:
+            print(f"    NO ROSTER MATCH: {u}")
     for st, stats in lab_stats:
         print(f"  labyrinth {st}: {stats['matched']} joined, "
               f"{stats['untracked']} in untracked alliances")

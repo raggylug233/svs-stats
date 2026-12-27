@@ -13,9 +13,10 @@
   const BUCKET = 25_000_000;
   const ALL = "__all__";
 
-  // The two things a chart can be about. Power is on every player; the
-  // Labyrinth score is only on those who made their state's top 100, so
-  // anything drawing it has to say how many players it actually covers.
+  // The things a chart can be about. Power is on every player. The Labyrinth
+  // score is only on those who made their state's top 100, and core power
+  // (power minus troop power) only on those in their state's top 100 by troop
+  // power, so anything drawing those has to say how many players it covers.
   const METRICS = {
     power: {
       label: "Power",
@@ -32,6 +33,20 @@
       bucketWord: "50-stage",
       yStep: 5_000,
       fromZero: false, // scores cluster in a narrow band; start where they do
+      partial: "only each state's top 100 have a Labyrinth score",
+      covered: "on a top-100 Labyrinth board",
+      countWord: "ranked",
+    },
+    core: {
+      label: "Core power",
+      of: (p) => (p.core == null ? null : p.core),
+      bucket: 25_000_000,
+      bucketWord: "25M",
+      yStep: 50_000_000,
+      fromZero: true,
+      partial: "only each state's top 100 by troop power have troop data",
+      covered: "in their state's top 100 by troop power",
+      countWord: "with troop data",
     },
   };
 
@@ -61,9 +76,11 @@
 
   // Same three jobs for either metric: a y-axis tick, an x-axis bucket label,
   // and a single measurement in a tooltip or caption.
-  const axisFmt = (m, n) => (m === "power" ? fmtB(n) : fmtInt(Math.round(n)));
-  const bucketFmt = (m, n) => (m === "power" ? fmtM(n) : fmtInt(n));
-  const valueFmt = (m, n) => (m === "power" ? fmtPower(n) : fmtInt(n));
+  // Power and core power are both power; only the Labyrinth is a plain count.
+  const isPowerLike = (m) => m !== "labyrinth";
+  const axisFmt = (m, n) => (isPowerLike(m) ? fmtB(n) : fmtInt(Math.round(n)));
+  const bucketFmt = (m, n) => (isPowerLike(m) ? fmtM(n) : fmtInt(n));
+  const valueFmt = (m, n) => (isPowerLike(m) ? fmtPower(n) : fmtInt(n));
 
   // Some rosters are only partly captured — the screenshots ran out before the
   // list did. Their totals are real but low, so mark them everywhere they show
@@ -83,7 +100,7 @@
     q: "",
     picked: new Set(), // alliance keys currently shown
     chartMode: "alliance", // "alliance" | "state" (aggregate)
-    metric: "power", // "power" | "labyrinth"
+    metric: "power", // "power" | "labyrinth" | "core"
     ranks: new Set(RANKS), // ranks currently shown
     furnace: ALL,
   };
@@ -224,7 +241,7 @@
             ? "No alliances selected — pick at least one alliance."
             : !players.length
               ? "No ranks selected — pick at least one rank."
-              : "No selected chief has a Labyrinth score — only each state's top 100 do.",
+              : `No selected chief has a ${M_.label.toLowerCase()} value — ${M_.partial}.`,
         })
       );
       return;
@@ -287,10 +304,9 @@
     yMax = Math.ceil(yMax / M_.yStep) * M_.yStep || M_.yStep;
 
     const scopeLabel = state.stateFilter === ALL ? "All states" : `State ${state.stateFilter}`;
-    const covered =
-      state.metric === "labyrinth"
-        ? ` • ${fmtInt(scored.length)} of ${fmtInt(players.length)} selected chiefs are on a top-100 board`
-        : "";
+    const covered = M_.covered
+      ? ` • ${fmtInt(scored.length)} of ${fmtInt(players.length)} selected chiefs are ${M_.covered}`
+      : "";
     $("#chart-sub").textContent =
       `${scopeLabel} — ${M_.label}, ${byState ? "one chart per state" : "one chart per alliance"}, ` +
       `${M_.bucketWord} buckets • shared Y max ${axisFmt(state.metric, yMax)}${covered}`;
@@ -397,7 +413,7 @@
         cap.appendChild(
           el("span", {
             class: "cap-sub",
-            text: state.metric === "labyrinth" ? `${detail} • ${u.n} ranked` : detail,
+            text: M_.countWord ? `${detail} • ${u.n} ${M_.countWord}` : detail,
           })
         );
 
@@ -519,15 +535,15 @@
         y = val(b.furnace);
       } else if (k === "index") {
         return 0;
-      } else if (k === "labyrinth") {
-        // No score is "not on the board", not "scored nothing" -- keep those
+      } else if (k === "labyrinth" || k === "core") {
+        // No value is "not on the board", not "scored nothing" -- keep those
         // rows at the bottom whichever direction the column is sorted.
-        if (a.labyrinth == null || b.labyrinth == null) {
-          if (a.labyrinth == null && b.labyrinth == null) return 0;
-          return a.labyrinth == null ? 1 : -1;
+        if (a[k] == null || b[k] == null) {
+          if (a[k] == null && b[k] == null) return 0;
+          return a[k] == null ? 1 : -1;
         }
-        x = a.labyrinth;
-        y = b.labyrinth;
+        x = a[k];
+        y = b[k];
       } else {
         x = a[k];
         y = b[k];
@@ -553,6 +569,20 @@
         tr.appendChild(nameTd);
 
         tr.appendChild(el("td", { class: "num", text: fmtPower(p.power) }));
+        // Core power = power minus troop power; only known for each state's
+        // top 100 by troop power.
+        const core = el("td", { class: "num" });
+        if (p.core == null) {
+          core.textContent = "\u2014";
+          core.style.color = "var(--ink-3)";
+        } else {
+          core.textContent = fmtPower(p.core);
+          core.setAttribute(
+            "title",
+            `Troops ${fmtPower(p.troops)} (rank ${p.troopsRank} in state ${p.state})`
+          );
+        }
+        tr.appendChild(core);
         // Only each state's top 100 have a Labyrinth score at all.
         const lab = el("td", { class: "num" });
         if (p.labyrinth == null) {
@@ -700,10 +730,9 @@
       host.replaceChildren(
         el("p", {
           class: "empty",
-          text:
-            state.metric === "labyrinth"
-              ? "No selected chief has a Labyrinth score — only each state's top 100 do."
-              : "No chiefs selected.",
+          text: M_.partial
+            ? `No selected chief has a ${M_.label.toLowerCase()} value — ${M_.partial}.`
+            : "No chiefs selected.",
         })
       );
       return;
@@ -837,7 +866,7 @@
         else {
           state.sortKey = key;
           // Numeric "bigger is better" columns open descending; names open A-Z.
-          state.sortDir = key === "power" || key === "labyrinth" ? -1 : 1;
+          state.sortDir = ["power", "core", "labyrinth"].includes(key) ? -1 : 1;
         }
         document
           .querySelectorAll("#player-table th[aria-sort]")
