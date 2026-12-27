@@ -1,0 +1,7324 @@
+{
+ "date": "2026.12.26",
+ "states": [
+  "3178",
+  "3187"
+ ],
+ "playerCount": 715,
+ "alliances": [
+  {
+   "tag": "VKR",
+   "name": "Vikings",
+   "state": "3178",
+   "memberCount": 99,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:21:14Z",
+   "key": "3178_VKR",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 10,
+    "R3": 87,
+    "R2": 0,
+    "R1": 1
+   },
+   "totalPower": 48371403522
+  },
+  {
+   "tag": "SIN",
+   "name": "DevilsAdvocates",
+   "state": "3178",
+   "memberCount": 96,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:22:09Z",
+   "key": "3178_SIN",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 10,
+    "R3": 77,
+    "R2": 5,
+    "R1": 3
+   },
+   "totalPower": 41746150826
+  },
+  {
+   "tag": "TTC",
+   "name": "東都",
+   "state": "3178",
+   "memberCount": 91,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:22:09Z",
+   "key": "3178_TTC",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 12,
+    "R3": 64,
+    "R2": 0,
+    "R1": 14
+   },
+   "totalPower": 37275705271
+  },
+  {
+   "tag": "UFO",
+   "name": "Aliens",
+   "state": "3178",
+   "memberCount": 96,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:23:38Z",
+   "key": "3178_UFO",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 10,
+    "R3": 57,
+    "R2": 18,
+    "R1": 10
+   },
+   "totalPower": 33956181398
+  },
+  {
+   "tag": "Ttc",
+   "name": "東都Academy",
+   "state": "3178",
+   "memberCount": 69,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:23:38Z",
+   "key": "3178_TTCA",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 18,
+    "R3": 44,
+    "R2": 0,
+    "R1": 6
+   },
+   "totalPower": 15496965135
+  },
+  {
+   "tag": "TEA",
+   "name": "TheEternalArt",
+   "state": "3178",
+   "memberCount": 59,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:23:38Z",
+   "key": "3178_TEA",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 3,
+    "R3": 32,
+    "R2": 0,
+    "R1": 23
+   },
+   "totalPower": 13022619817
+  },
+  {
+   "tag": "SHE",
+   "name": "ShadowEmpire",
+   "state": "3187",
+   "memberCount": 99,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:24:47Z",
+   "key": "3187_SHE",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 9,
+    "R3": 47,
+    "R2": 31,
+    "R1": 11
+   },
+   "totalPower": 34702022438
+  },
+  {
+   "tag": "PLR",
+   "name": "Polaris",
+   "state": "3187",
+   "memberCount": 57,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:24:47Z",
+   "key": "3187_PLR",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 6,
+    "R3": 40,
+    "R2": 10,
+    "R1": 0
+   },
+   "totalPower": 15996728064
+  },
+  {
+   "tag": "EMP",
+   "name": "Empire",
+   "state": "3187",
+   "memberCount": 49,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T00:24:47Z",
+   "key": "3187_EMP",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 11,
+    "R3": 35,
+    "R2": 2,
+    "R1": 0
+   },
+   "totalPower": 10743347847
+  }
+ ],
+ "players": [
+  {
+   "chiefName": "MrWinterLemonᵛᵏʳ",
+   "power": 500889047,
+   "rank": "R5",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rolloᵛᵏʳ",
+   "power": 815818482,
+   "rank": "R4",
+   "furnace": "fc10",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Schamser",
+   "power": 739750135,
+   "rank": "R4",
+   "furnace": "fc10",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mushroom",
+   "power": 703383688,
+   "rank": "R4",
+   "furnace": "fc10",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "FMC",
+   "power": 701985413,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Peppermint",
+   "power": 697630305,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Germ",
+   "power": 628851707,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "kaliグラ",
+   "power": 605425454,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ColossusX",
+   "power": 586740732,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "mynoghra",
+   "power": 405160489,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mint",
+   "power": 386391354,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Priest SHREKᵛᵏʳ",
+   "power": 777137604,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Chaky",
+   "power": 696502285,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fight to the End",
+   "power": 688447029,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ragnar ~~071603",
+   "power": 662108119,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fionaᵛᵏʳ",
+   "power": 645660485,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Schnitzel Ninja",
+   "power": 633823376,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Gin",
+   "power": 628405501,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Spike",
+   "power": 627348138,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Shozzi9",
+   "power": 623803971,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Warrior Wolf",
+   "power": 619993457,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hnooᶜᵒ²",
+   "power": 606765625,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Micky",
+   "power": 599745782,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "huam31",
+   "power": 592611533,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ritnzgerbread",
+   "power": 590827713,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "3C Explorer",
+   "power": 573547485,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ExChaos~",
+   "power": 572209516,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DoomsTayxo",
+   "power": 569029347,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Eggplant",
+   "power": 566186017,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TheGrimLemonᵛᵏʳ",
+   "power": 564835518,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "REDDragon",
+   "power": 564230022,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "IRA",
+   "power": 558970594,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sassafras McGill",
+   "power": 553416137,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lava",
+   "power": 546472821,
+   "rank": "R3",
+   "furnace": "fc10",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "St Dublin 1890",
+   "power": 546377625,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ExChristmasBasti",
+   "power": 537199236,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "exLUIS",
+   "power": 532358476,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Awesome & Merry",
+   "power": 531550209,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ƛʟʙᴇʀᴛᴏ",
+   "power": 531087532,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ҝᴏɴᴀ",
+   "power": 527387260,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Eddy",
+   "power": 526781725,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Allis Tsoi",
+   "power": 525504059,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Atman",
+   "power": 521578240,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lyne ᵛᵏʳ",
+   "power": 520819780,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ranu",
+   "power": 509451415,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "M͡ɪᴢᴇᴀᴜx",
+   "power": 503101175,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SantaCox",
+   "power": 499001013,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fenerbahçe",
+   "power": 487676734,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kaerii",
+   "power": 485816351,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "smokedduck",
+   "power": 482913307,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "fREEyaᵛᵏʳ",
+   "power": 481038204,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DE fUnG gUl !!",
+   "power": 477807465,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Snowman",
+   "power": 476830485,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "PΣΛϾΣ",
+   "power": 459695016,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Aashman",
+   "power": 458311369,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "The Joker",
+   "power": 456030612,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Floki",
+   "power": 451364205,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fluffy",
+   "power": 447981591,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "YobuShobuSunGoku",
+   "power": 446595148,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "reeindeer",
+   "power": 446442062,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lucianᵛᵏʳ",
+   "power": 445715371,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Buu",
+   "power": 445511558,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "count spankalot",
+   "power": 441380239,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RSM183",
+   "power": 436752836,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Eluise Deer",
+   "power": 432292723,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Eggs",
+   "power": 430935209,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Λᴜʀᴀʟᴀ",
+   "power": 424915390,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Saladin",
+   "power": 424528027,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "sam",
+   "power": 424197370,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Meg",
+   "power": 424183187,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sun God Nika",
+   "power": 422098005,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Stone",
+   "power": 418886921,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "౨ৎ ʜɪʀᴀʏᴀ ౨ৎ",
+   "power": 411495641,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Pandatschu",
+   "power": 404338040,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LittleM͡ɪᴢDeer",
+   "power": 400145843,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "BSM",
+   "power": 388672076,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ryan라이언",
+   "power": 380202804,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Danny",
+   "power": 378269893,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ayllá",
+   "power": 378252404,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SABINKA",
+   "power": 375755098,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tohrmentᵛᵏʳ",
+   "power": 373759276,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "VivaNoelleᵛᵏʳ",
+   "power": 372515269,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Admiral Weakie",
+   "power": 369658669,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Amy",
+   "power": 359176013,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "jinnnnnjinnn666",
+   "power": 344223365,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bellatryx",
+   "power": 341070009,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SUGAd2",
+   "power": 337046056,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bay",
+   "power": 335322468,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "REDGen X Unisol",
+   "power": 334997416,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Reptans",
+   "power": 321868989,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "CCL ᴿᴱᴰ",
+   "power": 304841934,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "'mV",
+   "power": 303127903,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "glazed Art",
+   "power": 294174306,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Romain",
+   "power": 293495053,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mouser",
+   "power": 292525665,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord jan",
+   "power": 277708873,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "sacrisoiri",
+   "power": 261473110,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TÜRK Ottoman",
+   "power": 233867097,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Eddie",
+   "power": 627218241,
+   "rank": "R1",
+   "furnace": "fc9",
+   "alliance": "Vikings",
+   "allianceTag": "VKR",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "eneny",
+   "power": 521152472,
+   "rank": "R5",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "༺GuGu༻",
+   "power": 687543300,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Geyn12",
+   "power": 579271781,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "WARMachine",
+   "power": 546850116,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "iain frost",
+   "power": 514307992,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Klaus",
+   "power": 511433182,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Leynaa",
+   "power": 481145745,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TMB Reynolds",
+   "power": 476233762,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Matty H",
+   "power": 393706140,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Red Nose R¥NO",
+   "power": 361796750,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Chaos",
+   "power": 358543184,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tomo",
+   "power": 814507276,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ced",
+   "power": 811648649,
+   "rank": "R3",
+   "furnace": "fc10",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Stanga",
+   "power": 659396244,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Arwen",
+   "power": 649603426,
+   "rank": "R3",
+   "furnace": "fc10",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ketis",
+   "power": 606588783,
+   "rank": "R3",
+   "furnace": "fc10",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "FedeC",
+   "power": 602849813,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bad Santa Kloss",
+   "power": 591737429,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dziadek",
+   "power": 588089702,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tanmay",
+   "power": 584110087,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Indomitable",
+   "power": 580464930,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rae111",
+   "power": 575091169,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Anya",
+   "power": 567509761,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Edo",
+   "power": 562704777,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hassikkome",
+   "power": 537702508,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Pipeline",
+   "power": 534390811,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ThibThib",
+   "power": 526652376,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DÉiMOS",
+   "power": 521748863,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bebuss",
+   "power": 517843275,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Jumbo Joe",
+   "power": 512863397,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LordTheGreatest",
+   "power": 504160215,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "David Hasselhoff",
+   "power": 500411823,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Peach",
+   "power": 498115405,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "kr1dm",
+   "power": 496984192,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KingJambumede",
+   "power": 491261395,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "elvs",
+   "power": 490165395,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Habanero319",
+   "power": 488158186,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Elderberry",
+   "power": 481662050,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AlexWinter",
+   "power": 475490418,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Klepto Kookie",
+   "power": 472482134,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord Lesser ᴰᴷᴵ",
+   "power": 466008088,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "YİĞİT 2025",
+   "power": 460560158,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Thund3r_N4",
+   "power": 458892354,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "pina tinseltoes",
+   "power": 457780613,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Xena",
+   "power": 456148061,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Darkzeeko",
+   "power": 446847986,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ivaniot",
+   "power": 446009965,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "grasssnakee ᶠᵃᵐ",
+   "power": 440093012,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hell WiTh jœ",
+   "power": 439674380,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Milord",
+   "power": 435127705,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kraplja",
+   "power": 434668135,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hunger4More",
+   "power": 434252882,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "huam41",
+   "power": 432854161,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "°°CALIBRY°°",
+   "power": 428972125,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kitto Katto",
+   "power": 425104117,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ferfecir",
+   "power": 417554260,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "GaTTo",
+   "power": 409303944,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kate",
+   "power": 401092420,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LordOfSurvival",
+   "power": 391444809,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Balu",
+   "power": 388726167,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "itzdk420",
+   "power": 387566816,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ItsAllemao",
+   "power": 381571272,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Šaturdaÿ",
+   "power": 381188165,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sloane",
+   "power": 374336491,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ametystin ᶠᵃᵐ",
+   "power": 368678655,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "bygor666",
+   "power": 368639276,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Big n Hairy",
+   "power": 366639124,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "HackeRolf",
+   "power": 366562473,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ania 2000",
+   "power": 364533310,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MaD_MaN",
+   "power": 356260224,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sugarpot",
+   "power": 355468600,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "JBV",
+   "power": 353304491,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "#삐약#",
+   "power": 348231038,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Stesha",
+   "power": 339381858,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "jxjsjxjxj",
+   "power": 339177119,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Cui",
+   "power": 330089605,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Paulababy",
+   "power": 318662639,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Old Viking",
+   "power": 316123432,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Chrisisthebe",
+   "power": 316077923,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MaddAdder89",
+   "power": 309150790,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "CamilaLib",
+   "power": 292258081,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Geo",
+   "power": 285408870,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Thiago Casarini",
+   "power": 278613057,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ExHou~",
+   "power": 262668590,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TheAuP",
+   "power": 262127367,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "I'm EM",
+   "power": 257611691,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "saransh45",
+   "power": 254012034,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lavine121",
+   "power": 234718315,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "犬醉雨",
+   "power": 271964326,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ragnar&Logan",
+   "power": 264963574,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sumqayit",
+   "power": 255876344,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hakuji_Akaza",
+   "power": 235069622,
+   "rank": "R2",
+   "furnace": "fc5",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Stormwind",
+   "power": 223673824,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rochus0815",
+   "power": 530538564,
+   "rank": "R1",
+   "furnace": "fc8",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "乙月｜ル",
+   "power": 246854213,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "FrostByte",
+   "power": 200654798,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "DevilsAdvocates",
+   "allianceTag": "SIN",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "是RJ",
+   "power": 651244511,
+   "rank": "R5",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "一翦寒梅 BPlum",
+   "power": 1010317698,
+   "rank": "R4",
+   "furnace": "fc10",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "卡卡～kaka",
+   "power": 691019720,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Zephon",
+   "power": 669047299,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "肛莖戀精速濕DK",
+   "power": 658207833,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "陳平安 Ping an",
+   "power": 648048887,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "倉之鼠",
+   "power": 577405737,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ZeroTseng",
+   "power": 571417591,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SHooWৎ୭",
+   "power": 536111399,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "璽玥Moon",
+   "power": 516815963,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "藍莓 BBerry",
+   "power": 499522434,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RJJJ",
+   "power": 269566703,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "迷你莓 Min Bb",
+   "power": 58393221,
+   "rank": "R4",
+   "furnace": "fc2",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "浮雲子",
+   "power": 691483905,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "雲舞飛揚",
+   "power": 670437445,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "山城大支老",
+   "power": 653927359,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "唐伯虎點秋香Weiss",
+   "power": 642983457,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "龍舞君",
+   "power": 600606773,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SEVEN73",
+   "power": 578038168,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "甲骨文Oracle",
+   "power": 574971350,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "H2O 烤麻糬",
+   "power": 568855728,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dharma 咖啡",
+   "power": 561462763,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ᴜᴛᴏᴘɪᴀ",
+   "power": 560895580,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "fighting 1234",
+   "power": 550049374,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "半生勿勿兩手空空",
+   "power": 538594808,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "頹廢007＾___＾_｝",
+   "power": 524529267,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "憂鬱blue_0o0_",
+   "power": 523261908,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "打熊冰啤酒123",
+   "power": 522766641,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "語sin",
+   "power": 522145356,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AA乃奶",
+   "power": 510211417,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mini Do",
+   "power": 509542804,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "弱弱弱不辣幾",
+   "power": 497357011,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "念唸惗稔菍淰焾棯艌鯰",
+   "power": 491457251,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小Jie貴庚",
+   "power": 491227810,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Adox Thea",
+   "power": 479016789,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小建的天空",
+   "power": 478376545,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "NiNi",
+   "power": 474391604,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "燒酒蝦冷就要補一下",
+   "power": 468435582,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "calippone69",
+   "power": 461717071,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ALEKS",
+   "power": 456299260,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "CrownLand",
+   "power": 440344459,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Atticus",
+   "power": 439569751,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "白白88",
+   "power": 432542491,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "宮美春洽",
+   "power": 430040883,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "於 一",
+   "power": 422737665,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "呈祥獻瑞",
+   "power": 422577100,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "肥達達",
+   "power": 418348023,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "兵荒馬亂中找和平",
+   "power": 414599582,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Хама",
+   "power": 401963552,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RollingPaper",
+   "power": 394956455,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "山林老木",
+   "power": 392683338,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "zhen",
+   "power": 392590751,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "夜SUN",
+   "power": 383687447,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "水仙子 Silvermist",
+   "power": 377202759,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "蒜頭雞",
+   "power": 376275634,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dou 豆仔",
+   "power": 344959233,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "請支援輸贏",
+   "power": 339054495,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "神機 隋酪",
+   "power": 335793417,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "阿良很猛",
+   "power": 324047001,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "天之嬌女",
+   "power": 297527202,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Saadia _aboali",
+   "power": 289023359,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "˚αgηєʂια°⨾༊·˚ᵀᵀᶜ",
+   "power": 283886520,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "GGININDER7899",
+   "power": 273758343,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mini zzz",
+   "power": 263090698,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Khans@",
+   "power": 262063794,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ChaNi",
+   "power": 260148276,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "bdu",
+   "power": 253430594,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "喝綠茶比較健康些Tea",
+   "power": 243171633,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "HiWinnie",
+   "power": 242133515,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Quokka",
+   "power": 234294705,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KingJambumedeᴬᴱᵀ",
+   "power": 229751413,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KobeTseng",
+   "power": 211890419,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RoRo",
+   "power": 189145756,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "開心遊玩就是帥",
+   "power": 177766936,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "gvancela",
+   "power": 158068661,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SPETS911",
+   "power": 142464024,
+   "rank": "R3",
+   "furnace": "fc1",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小小凱",
+   "power": 104454301,
+   "rank": "R3",
+   "furnace": "f30",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "把石板還來",
+   "power": 460583677,
+   "rank": "R1",
+   "furnace": "fc9",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "doma",
+   "power": 435734929,
+   "rank": "R1",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "奔雷手文泰來",
+   "power": 426328184,
+   "rank": "R1",
+   "furnace": "fc8",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "多尼多尼·喬巴",
+   "power": 358790305,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "James xiaohe",
+   "power": 348042825,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Skorpion",
+   "power": 321325407,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Carol_",
+   "power": 311533738,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "咪泥nii",
+   "power": 301463316,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "男精紅姐",
+   "power": 204649716,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MOAZAM 123",
+   "power": 134904712,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "只想退休钟先生",
+   "power": 127135772,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "rider kain",
+   "power": 126030141,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小肛莖",
+   "power": 98193623,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Little zZZ",
+   "power": 60782719,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "東都",
+   "allianceTag": "TTC",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Shaka",
+   "power": 491873890,
+   "rank": "R5",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Raggy Claus",
+   "power": 687591555,
+   "rank": "R4",
+   "furnace": "fc10",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "S a s s y",
+   "power": 678157907,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Siren Katt",
+   "power": 625466453,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Nibbler",
+   "power": 619913316,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ᥫ᭡ Mai",
+   "power": 603784543,
+   "rank": "R4",
+   "furnace": "fc10",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "GHØSTFΔCĒ",
+   "power": 598920391,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Interstellar",
+   "power": 574429693,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Awares",
+   "power": 550523980,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ananas",
+   "power": 529549254,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ananas Comosus",
+   "power": 295182352,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Team BiscuitWeek",
+   "power": 798447172,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Chytras ᴬᴺᴸ",
+   "power": 674942249,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LE RAT CANAM",
+   "power": 624034937,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Greys",
+   "power": 583932180,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fangs of Maple",
+   "power": 566702747,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Leoder",
+   "power": 539525964,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "PsyPat",
+   "power": 490436940,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ms Get Down ɢɢ",
+   "power": 488194666,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Reddyvetty",
+   "power": 480736676,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lïna",
+   "power": 480338993,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fogy",
+   "power": 455623378,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tosha",
+   "power": 453701963,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Junho",
+   "power": 445345086,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "༄ᶦᶰᵈ᭄ EiffeLyn࿐",
+   "power": 423133685,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Peter",
+   "power": 401229942,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "jojo le rigolo",
+   "power": 401127872,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Wrath",
+   "power": 392518477,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Coloso",
+   "power": 388821270,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ESPARTACO",
+   "power": 380847680,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord of North",
+   "power": 376816704,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "⠀Jesse⠀",
+   "power": 374720624,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dobbinater",
+   "power": 370514246,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "İbrahim",
+   "power": 369888881,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SNOW X JOKER",
+   "power": 368167804,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Arwres",
+   "power": 362550255,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sanimales",
+   "power": 359336498,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Middletonia",
+   "power": 353515231,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Aylinﾠ",
+   "power": 351475943,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "8SMITTY8",
+   "power": 346281825,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Patti",
+   "power": 344503080,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ᶦ᭄R̷A̷D̷A̷°࿐",
+   "power": 343195983,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Gemini",
+   "power": 342572689,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Doxter",
+   "power": 334572563,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Manabeille",
+   "power": 323624194,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "~SHADAI~",
+   "power": 320416045,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord Kempington",
+   "power": 318972622,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LMX",
+   "power": 318661189,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Little C",
+   "power": 304233762,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SANCAK",
+   "power": 285926590,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Little Dude",
+   "power": 285710479,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "True Emperor ᵂᴬᴿ",
+   "power": 279153724,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Denara",
+   "power": 269050894,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sapa",
+   "power": 269024880,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Duck",
+   "power": 267831336,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ᵂᴬᴿ Lord",
+   "power": 259653045,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Panda",
+   "power": 257052984,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SHERE KHAN",
+   "power": 255779072,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Freefall",
+   "power": 243814900,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Yarden",
+   "power": 237851174,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Benson",
+   "power": 236327924,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ᵂᴬᴿ Phantom",
+   "power": 224384443,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Theᵂᴬᴿ Conqueror",
+   "power": 217046171,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lily blue",
+   "power": 208931505,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Razira",
+   "power": 208391592,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "capy bara",
+   "power": 208080390,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Happy",
+   "power": 196102741,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Irumachi",
+   "power": 192053004,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ʚଓ Maiᵛᵒˡ² ʚଓ",
+   "power": 491664232,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DENA",
+   "power": 384389402,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "PufferFish ʳᵃᵍ",
+   "power": 349827001,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Soria",
+   "power": 309832469,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "المهندسة",
+   "power": 296682164,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord_Kris",
+   "power": 288377303,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Anunnaki",
+   "power": 264107577,
+   "rank": "R2",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Türk Devleti",
+   "power": 261274402,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "꧁LOLA5꧂",
+   "power": 259868048,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Celestis",
+   "power": 243428558,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MiniTayxo",
+   "power": 229160416,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MVRCO",
+   "power": 229090850,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Cassss",
+   "power": 200683208,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "#3174Crazy",
+   "power": 199945333,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Beats",
+   "power": 193650675,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Georgette Candy",
+   "power": 143413149,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Chego",
+   "power": 60171456,
+   "rank": "R2",
+   "furnace": "fc2",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Pauloo",
+   "power": 170313,
+   "rank": "R2",
+   "furnace": "f10",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ananas~Gb",
+   "power": 486663125,
+   "rank": "R1",
+   "furnace": "fc8",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "#3174joemama",
+   "power": 357123450,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "乇匚丂ㄒ卂丂ㄚ",
+   "power": 316153849,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kaptain Kurt",
+   "power": 295129652,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "effylyt",
+   "power": 292996286,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Нежная",
+   "power": 268697768,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "The uncle",
+   "power": 194206477,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Gang&ter",
+   "power": 167149627,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mahvie",
+   "power": 141444757,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Savage",
+   "power": 119657654,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "Aliens",
+   "allianceTag": "UFO",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小藍莓sBBerry",
+   "power": 293590384,
+   "rank": "R5",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "12少",
+   "power": 662678531,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fine",
+   "power": 563984417,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小卡卡～Kaka",
+   "power": 530855249,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "頑皮豹 Pink Panther",
+   "power": 527605869,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "蕭告 crazydog",
+   "power": 517755011,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "櫻桃蘿蔔",
+   "power": 454625313,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小 H 的家",
+   "power": 391810706,
+   "rank": "R4",
+   "furnace": "fc5",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "山城小支老",
+   "power": 390268301,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "烤熊肉",
+   "power": 373249472,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "炸熊排",
+   "power": 373140479,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SHooWᰔᩚ",
+   "power": 362842386,
+   "rank": "R4",
+   "furnace": "fc5",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小平安",
+   "power": 355381242,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "漆漆三",
+   "power": 345657716,
+   "rank": "R4",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小璽玥moon",
+   "power": 296322220,
+   "rank": "R4",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "rEtop",
+   "power": 256475147,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "打熊打熊321",
+   "power": 211612425,
+   "rank": "R4",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "unknown180",
+   "power": 144717448,
+   "rank": "R4",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "迷你藍莓 Min Bb",
+   "power": 70383925,
+   "rank": "R4",
+   "furnace": "fc3",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "718",
+   "power": 438011567,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "utwang",
+   "power": 434189786,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "在此期間有興趣",
+   "power": 405628451,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mini章魚",
+   "power": 364914445,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "happy8",
+   "power": 352131074,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "時空穿約者",
+   "power": 349846313,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Beverly",
+   "power": 332386064,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "蔔蘿桃櫻",
+   "power": 330228250,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "JAYLON",
+   "power": 322886706,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LLS69",
+   "power": 309349919,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "親愛王總",
+   "power": 291199024,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KC Wu",
+   "power": 282355522,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小寶瓶",
+   "power": 259283083,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "菲菲歡樂國",
+   "power": 250389640,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mini Mini Do",
+   "power": 241099159,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mini水仙子",
+   "power": 230277007,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小甲骨文Oracle",
+   "power": 216816035,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "dul",
+   "power": 214769185,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "心灰意冷",
+   "power": 211382743,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "2代目閻魔",
+   "power": 188710241,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lazypl",
+   "power": 184715127,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "HolyDeath",
+   "power": 181922931,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "mini utwang",
+   "power": 173328204,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RaymondL",
+   "power": 163893020,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Have a good one",
+   "power": 151463261,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "道常無為",
+   "power": 139977962,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Madá",
+   "power": 98017080,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TRON",
+   "power": 91537645,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "CLUE",
+   "power": 87501877,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Syuwan",
+   "power": 76633958,
+   "rank": "R3",
+   "furnace": "f30",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "nnnnnnni",
+   "power": 74282148,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MiniJBR",
+   "power": 73643825,
+   "rank": "R3",
+   "furnace": "f30",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Yojiru ~",
+   "power": 63385887,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "its_juju_world",
+   "power": 61022723,
+   "rank": "R3",
+   "furnace": "f29",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "꧁ MĪVARA ꧂",
+   "power": 60929532,
+   "rank": "R3",
+   "furnace": "f28",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "愛喝紅茶",
+   "power": 51881947,
+   "rank": "R3",
+   "furnace": "f27",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "星河漫漫雲軒月",
+   "power": 47572586,
+   "rank": "R3",
+   "furnace": "f26",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "咖啡拿鐵",
+   "power": 39184691,
+   "rank": "R3",
+   "furnace": "f26",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kayctus 仙人掌",
+   "power": 38566906,
+   "rank": "R3",
+   "furnace": "f28",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Spiderman 12",
+   "power": 35554005,
+   "rank": "R3",
+   "furnace": "f17",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "abcde",
+   "power": 20678134,
+   "rank": "R3",
+   "furnace": "f26",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LolStolemyHaHa",
+   "power": 18315620,
+   "rank": "R3",
+   "furnace": "f24",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tatter",
+   "power": 17288491,
+   "rank": "R3",
+   "furnace": "f25",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小青木",
+   "power": 469473,
+   "rank": "R3",
+   "furnace": "f15",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ÈTÈRNÀMÈX",
+   "power": 149268946,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Elysian",
+   "power": 109618237,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SLAYR",
+   "power": 83863163,
+   "rank": "R1",
+   "furnace": "f29",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ttc@イザベラ",
+   "power": 38447332,
+   "rank": "R1",
+   "furnace": "f29",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "小豆仔",
+   "power": 12460117,
+   "rank": "R1",
+   "furnace": "f25",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Samy mourad",
+   "power": 2729852,
+   "rank": "R1",
+   "furnace": "f17",
+   "alliance": "東都Academy",
+   "allianceTag": "Ttc",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "GREYBEARD",
+   "power": 510983377,
+   "rank": "R5",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Flexx",
+   "power": 699058710,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Aurora_",
+   "power": 467800824,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "GILDER",
+   "power": 292751219,
+   "rank": "R4",
+   "furnace": "fc3",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rocklong",
+   "power": 595662405,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "《●Zevs●》",
+   "power": 536427961,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Abu Hamed",
+   "power": 454402669,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dinglezberriez",
+   "power": 415885516,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Devil",
+   "power": 397283584,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Victor25",
+   "power": 393062315,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kimia",
+   "power": 347450123,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Monty88",
+   "power": 346078643,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "YAFA",
+   "power": 338015879,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "evil queen",
+   "power": 331163963,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Morrigan",
+   "power": 330730782,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hugislava",
+   "power": 330393216,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bayan",
+   "power": 326628933,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Devid",
+   "power": 323709590,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Abu saud",
+   "power": 314560580,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lbd123go",
+   "power": 287293144,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "JODIO",
+   "power": 267004275,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "OWEN",
+   "power": 235916517,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DarkEyEs",
+   "power": 227380274,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RustyX",
+   "power": 226310609,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "zezo",
+   "power": 226139282,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "The UndertakeR",
+   "power": 209851780,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "indra family",
+   "power": 198715027,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RavenAge",
+   "power": 186810408,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Matty Kersh",
+   "power": 172021129,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Naya",
+   "power": 163346343,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "No One",
+   "power": 130277071,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Devil Jr",
+   "power": 122836623,
+   "rank": "R3",
+   "furnace": "f29",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "حمودي",
+   "power": 114472701,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Big Bear",
+   "power": 107113435,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "불멸의군주",
+   "power": 101241583,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Deiviid",
+   "power": 83688837,
+   "rank": "R3",
+   "furnace": "f30",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Drubt",
+   "power": 201857798,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "救護隊長",
+   "power": 148978781,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rage Heart",
+   "power": 143240917,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "حسين",
+   "power": 137351019,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Patkaaa",
+   "power": 131473537,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tylerss",
+   "power": 122296635,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Miss pink",
+   "power": 120867241,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "EmesNemed",
+   "power": 108498477,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord516350496",
+   "power": 103462564,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Idek tbh",
+   "power": 96240387,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Düsi1001",
+   "power": 89403352,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "taraki 2025",
+   "power": 89162970,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "YIGIT",
+   "power": 87712357,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mi123",
+   "power": 82909048,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord519004213",
+   "power": 75635121,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord519200974",
+   "power": 75079593,
+   "rank": "R1",
+   "furnace": "fc1",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "محمد سعيد",
+   "power": 73697467,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "밸브지",
+   "power": 73332287,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dexxter",
+   "power": 68526377,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "°༻Bυɳɳყ༺°",
+   "power": 64265457,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Stephanovitch",
+   "power": 47127497,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "The Magico 7",
+   "power": 41530548,
+   "rank": "R1",
+   "furnace": "f29",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Not A Gamer",
+   "power": 27501060,
+   "rank": "R1",
+   "furnace": "f26",
+   "alliance": "TheEternalArt",
+   "allianceTag": "TEA",
+   "state": "3178",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Torrance",
+   "power": 1096001349,
+   "rank": "R5",
+   "furnace": "fc10",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Heartstriker",
+   "power": 694112607,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AllHailNANA",
+   "power": 611289991,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "BadAssSnoop",
+   "power": 600029763,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "BadAssNANA",
+   "power": 544630610,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ⓋⒶⒹⒺⓇ",
+   "power": 478578701,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dirty Harry",
+   "power": 474042577,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Scully",
+   "power": 422748099,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Morrigan",
+   "power": 418257371,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Emergency R5",
+   "power": 3427328,
+   "rank": "R4",
+   "furnace": "f22",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "꧁DISO꧂",
+   "power": 762926834,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "香水lily 壹陸捌",
+   "power": 671594745,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "저승사자",
+   "power": 666932362,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "New7",
+   "power": 666752972,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "May~",
+   "power": 620803135,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "菈菈lala",
+   "power": 592892851,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "藍天白雲sky",
+   "power": 588500850,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mictlan",
+   "power": 571443605,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Coqzaq ˡᵘˣ",
+   "power": 568410251,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "PTR",
+   "power": 565217479,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tiger k●●n",
+   "power": 556293048,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hasan Koca",
+   "power": 551577249,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Arwenོ",
+   "power": 529195488,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kaido Winchester",
+   "power": 514474026,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Vênus Akira",
+   "power": 498766626,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Queen of Dragons",
+   "power": 495656887,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "A11C22L",
+   "power": 493466166,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "monss",
+   "power": 492289944,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ⓜⓞⓗⓐⓜⓜⓔⓓ",
+   "power": 483465966,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "sanad",
+   "power": 472852019,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Protonite",
+   "power": 440556915,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tuor",
+   "power": 436900965,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "\"WOW\"SIRYA\"",
+   "power": 422723109,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Pano",
+   "power": 416142205,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "오늘까지만한다",
+   "power": 405038099,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Cheng 1006",
+   "power": 404361691,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Monkers",
+   "power": 391782510,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Das Frech",
+   "power": 391742917,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Enesˡˢᵗ",
+   "power": 390252842,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Solo Leveling",
+   "power": 376295694,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Giranimo",
+   "power": 370570723,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rosiane",
+   "power": 368266329,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "& Princess &",
+   "power": 366689142,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Farinel",
+   "power": 358512271,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "glod",
+   "power": 356245834,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "GREAT 1453 EAGLE",
+   "power": 354994993,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "simple947",
+   "power": 352288438,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "joselu",
+   "power": 323836829,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "megar999",
+   "power": 321842878,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TEMUR",
+   "power": 315512663,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Remix",
+   "power": 303974378,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "夜行魔二世",
+   "power": 303531700,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Eleine",
+   "power": 297695176,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lau",
+   "power": 292344187,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lagertha",
+   "power": 227542605,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Millie 2",
+   "power": 138016955,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "maggie",
+   "power": 134165859,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "咪寶168",
+   "power": 506217381,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DimaSpartak",
+   "power": 453269417,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "33MeRSin38",
+   "power": 444901454,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kafka",
+   "power": 360790607,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DeepI3lue",
+   "power": 355806314,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Denhuesos",
+   "power": 347221948,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "F&A",
+   "power": 335174654,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "vankotka",
+   "power": 311494288,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Marcin204",
+   "power": 311362875,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "k●●n",
+   "power": 287018946,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "J¤~VENUE~¤捌捌捌",
+   "power": 273673746,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dameqq",
+   "power": 256189950,
+   "rank": "R2",
+   "furnace": "fc8",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Reyhane",
+   "power": 240567057,
+   "rank": "R2",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lordee",
+   "power": 239516367,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "WildOnes_01",
+   "power": 235784069,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Woong ˡˢᵗ",
+   "power": 226690087,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rosa",
+   "power": 207179643,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Breeze",
+   "power": 189201127,
+   "rank": "R2",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "andre ᵐᵉᵒʷ",
+   "power": 174544053,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mini City",
+   "power": 169974445,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fiko",
+   "power": 166711410,
+   "rank": "R2",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LittleAmbi",
+   "power": 147943848,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mini Muzan",
+   "power": 145553791,
+   "rank": "R2",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "aurora",
+   "power": 135349717,
+   "rank": "R2",
+   "furnace": "f30",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LordJP",
+   "power": 132792448,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Muzan v",
+   "power": 97185310,
+   "rank": "R2",
+   "furnace": "fc3",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dewgong",
+   "power": 92739807,
+   "rank": "R2",
+   "furnace": "f30",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mr Awesome",
+   "power": 88840751,
+   "rank": "R2",
+   "furnace": "fc2",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "kingDragon",
+   "power": 48354361,
+   "rank": "R2",
+   "furnace": "fc1",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "aespa",
+   "power": 36267353,
+   "rank": "R2",
+   "furnace": "f26",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Alice 3187",
+   "power": 16100706,
+   "rank": "R2",
+   "furnace": "f27",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RAZ ˡˢᵗ",
+   "power": 549017988,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bernaugirl",
+   "power": 203119862,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AMBs",
+   "power": 198933713,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "JULIET",
+   "power": 166477558,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "IIGoblinII",
+   "power": 152233482,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord's 27912",
+   "power": 115435865,
+   "rank": "R1",
+   "furnace": "fc7",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "한국사람",
+   "power": 97186721,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "WatchMeNami ˡˢᵗ",
+   "power": 87691367,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LilKaido",
+   "power": 62724739,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "omar mohamed",
+   "power": 60102128,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Electro 거미 13",
+   "power": 6222279,
+   "rank": "R1",
+   "furnace": "f24",
+   "alliance": "ShadowEmpire",
+   "allianceTag": "SHE",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dali",
+   "power": 600593412,
+   "rank": "R5",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Si࿐Ꭾ",
+   "power": 555937874,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Duck the halls",
+   "power": 540848187,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "◇ Merry Mia ◇",
+   "power": 540773887,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LilWick",
+   "power": 209473167,
+   "rank": "R4",
+   "furnace": "fc6",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "°°Remy Lebeau°°",
+   "power": 119626488,
+   "rank": "R4",
+   "furnace": "fc3",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lil Hoot",
+   "power": 6765582,
+   "rank": "R4",
+   "furnace": "f19",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KENNY",
+   "power": 583412902,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Notorious Baggie",
+   "power": 565989115,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Franky",
+   "power": 494756988,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Iñigo",
+   "power": 490771193,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Saad98",
+   "power": 457773753,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "papatya",
+   "power": 453354573,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Maciek",
+   "power": 451723506,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Krystal_",
+   "power": 410344720,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LorD°PrAxiS",
+   "power": 401624681,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "topsan",
+   "power": 389344994,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LordManos",
+   "power": 359527045,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Cj_crocz",
+   "power": 354183076,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Eddyx",
+   "power": 351317860,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "CatInSky",
+   "power": 340028350,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ɥɐᴉǝɯɐɾ",
+   "power": 330394683,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ted Bennett",
+   "power": 326189454,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rina Ri",
+   "power": 321636858,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "pearydo",
+   "power": 306529197,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Priyo Khan",
+   "power": 301174296,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "閒閒玩玩",
+   "power": 301017484,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Canoon",
+   "power": 292634828,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ŊYX",
+   "power": 289390715,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tala",
+   "power": 283356275,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Foxtueur",
+   "power": 272807900,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hanys",
+   "power": 257837524,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bersky",
+   "power": 225001281,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Wubbalubba",
+   "power": 220017338,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Smol ateeb",
+   "power": 200406734,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lynx20",
+   "power": 197050203,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "EMing",
+   "power": 188300441,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Aslam",
+   "power": 186346300,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "abdo refaat",
+   "power": 167629033,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Wuicho",
+   "power": 166600924,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "loadkim",
+   "power": 163781632,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Shadow",
+   "power": 142106343,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lordduck",
+   "power": 140038886,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Snoop D",
+   "power": 112390745,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "dree ʢᴗᴥᴗʡᶻ",
+   "power": 110166066,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ᴵᶜyouseekyoda421",
+   "power": 95455921,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "baby bersushi",
+   "power": 91518128,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "julie",
+   "power": 287160361,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "valen",
+   "power": 261861177,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mulder",
+   "power": 222544791,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "rayyan",
+   "power": 202431929,
+   "rank": "R2",
+   "furnace": "fc6",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MiniChivas",
+   "power": 143716258,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AlexKol",
+   "power": 133359178,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Таня",
+   "power": 129979108,
+   "rank": "R2",
+   "furnace": "fc7",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Doma水",
+   "power": 110041353,
+   "rank": "R2",
+   "furnace": "fc3",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Vulpix",
+   "power": 97547175,
+   "rank": "R2",
+   "furnace": "fc3",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LORD MMD",
+   "power": 40136192,
+   "rank": "R2",
+   "furnace": "f26",
+   "alliance": "Polaris",
+   "allianceTag": "PLR",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dan the man",
+   "power": 397797330,
+   "rank": "R5",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "السفير VIP",
+   "power": 499183880,
+   "rank": "R4",
+   "furnace": "fc9",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord in",
+   "power": 464985488,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lordkris",
+   "power": 336651251,
+   "rank": "R4",
+   "furnace": "fc6",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Archie_Toruń",
+   "power": 329168670,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TurkmenEmperor",
+   "power": 320643375,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "stellar",
+   "power": 299332202,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "༺Shani༻",
+   "power": 256361847,
+   "rank": "R4",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Meme",
+   "power": 227260653,
+   "rank": "R4",
+   "furnace": "fc6",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Murat44",
+   "power": 223479676,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DOZOR",
+   "power": 209070823,
+   "rank": "R4",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "FethuLLah Erdoş",
+   "power": 161493997,
+   "rank": "R4",
+   "furnace": "fc4",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Geraf",
+   "power": 425817126,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mafon89",
+   "power": 419401659,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "OP_Zoro",
+   "power": 328038363,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "King Joe",
+   "power": 311474220,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KHAN KINGDOM 7",
+   "power": 306095533,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Temoorkhlaile",
+   "power": 297909783,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Noeh_Malik25",
+   "power": 284427710,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Mobbit",
+   "power": 259721393,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fiftari",
+   "power": 249203614,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Dano1218",
+   "power": 249056165,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Freddy K3",
+   "power": 248492336,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "bornoa",
+   "power": 246360792,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Omegan",
+   "power": 236980978,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "P!qUeNu",
+   "power": 235361432,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Niki 2",
+   "power": 234605605,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "BelalanG_TempuR",
+   "power": 219002225,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "pinoy pride",
+   "power": 193034753,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "BeepBeep",
+   "power": 173054595,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "المارد الاصفر",
+   "power": 169776607,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord518421575",
+   "power": 160456376,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KING BADD 312207",
+   "power": 159141372,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Friofrijoles",
+   "power": 148645848,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Pano&",
+   "power": 144993436,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "silent~ember",
+   "power": 139351278,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kisnylon06",
+   "power": 135476874,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TVD",
+   "power": 134400072,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Little AHMEDᵏˢᵃ",
+   "power": 113577312,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Pablo1994",
+   "power": 107414781,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DrBeta",
+   "power": 100720560,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ashraf king",
+   "power": 98169363,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ken66",
+   "power": 89562284,
+   "rank": "R3",
+   "furnace": "fc1",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "mantaalex",
+   "power": 75427623,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Luchnik",
+   "power": 54112314,
+   "rank": "R3",
+   "furnace": "f30",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tetra",
+   "power": 47443923,
+   "rank": "R3",
+   "furnace": "f30",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Heroine Bunny",
+   "power": 2617960,
+   "rank": "R3",
+   "furnace": "f20",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "غLuciferخ",
+   "power": 184851013,
+   "rank": "R2",
+   "furnace": "fc5",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Pedrofarm",
+   "power": 33741377,
+   "rank": "R2",
+   "furnace": "f28",
+   "alliance": "Empire",
+   "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  }
+ ]
+}

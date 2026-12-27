@@ -321,6 +321,65 @@ ALLIANCES = {
         "rankLabels": {"R4": "Commanders", "R3": "Envoys", "R2": "Recruits", "R1": "Nomads"},
     },
  },
+"2026.12.26": {
+    # Pulled from the wosoracle.com MCP API (get_alliance), not screenshots, so
+    # there is no Info screen and no images. Powers are exact integers and the
+    # furnace is mapped from the raw level: <=30 -> fN, 31-34 -> f30, and
+    # FCn = 30+5n (sub-levels fold into their FC). infoTotalPower is left out on
+    # purpose: the API's alliance power is refreshed on a different clock from
+    # the members and runs 0.1-2% above their sum, so the truncation check
+    # would only ever fail. SHE and EMP each listed one empty placeholder member
+    # (no id, power 0); it is dropped and memberCount counts real members.
+    # Scope: every alliance over 10B power in each state (by get_kingdom); the
+    # next one down in 3187, [HUH], is 5.5B.
+    # 3178_TTCA is [Ttc]東都Academy -- keyed apart from [TTC] so the file names
+    # don't collide on case-insensitive filesystems.
+    "3178_VKR": {
+        "tag": "VKR", "name": "Vikings", "state": "3178",
+        "memberCount": 99, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:21:14Z",
+    },
+    "3178_SIN": {
+        "tag": "SIN", "name": "DevilsAdvocates", "state": "3178",
+        "memberCount": 96, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:22:09Z",
+    },
+    "3178_TTC": {
+        "tag": "TTC", "name": "東都", "state": "3178",
+        "memberCount": 91, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:22:09Z",
+    },
+    "3178_UFO": {
+        "tag": "UFO", "name": "Aliens", "state": "3178",
+        "memberCount": 96, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:23:38Z",
+    },
+    "3178_TTCA": {
+        "tag": "Ttc", "name": "東都Academy", "state": "3178",
+        "memberCount": 69, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:23:38Z",
+    },
+    "3178_TEA": {
+        "tag": "TEA", "name": "TheEternalArt", "state": "3178",
+        "memberCount": 59, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:23:38Z",
+    },
+    "3187_SHE": {
+        "tag": "SHE", "name": "ShadowEmpire", "state": "3187",
+        "memberCount": 99, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:24:47Z",
+    },
+    "3187_PLR": {
+        "tag": "PLR", "name": "Polaris", "state": "3187",
+        "memberCount": 57, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:24:47Z",
+    },
+    "3187_EMP": {
+        "tag": "EMP", "name": "Empire", "state": "3187",
+        "memberCount": 49, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T00:24:47Z",
+    },
+ },
 }
 
 RANK_ORDER = ["R5", "R4", "R3", "R2", "R1"]
@@ -462,7 +521,9 @@ def main() -> None:
                 "state": meta["state"],
                 "date": date,
             }
-            if forced_uncertain or name_is_uncertain(name):
+            # API-sourced names are exact strings, not reads of a screenshot.
+            from_api = meta.get("source") == "wosoracle"
+            if forced_uncertain or (not from_api and name_is_uncertain(name)):
                 player["nameUncertain"] = True
             if not name:
                 player["nameUncertain"] = True
