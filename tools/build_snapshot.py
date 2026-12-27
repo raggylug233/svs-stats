@@ -586,6 +586,7 @@ def main() -> None:
                 "alliance": meta["name"],
                 "allianceTag": meta["tag"],
                 "state": meta["state"],
+                "allianceKey": key,
                 "date": date,
             }
             # API-sourced names are exact strings, not reads of a screenshot.

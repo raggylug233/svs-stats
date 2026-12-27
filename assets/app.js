@@ -113,12 +113,17 @@
       (a) => state.stateFilter === ALL || a.state === state.stateFilter
     );
 
+  // The alliance a player belongs to, as the alliance list keys it. Usually
+  // "<state>_<tag>", but two tags differing only in case (TTC/Ttc, FIO/Fio)
+  // get distinct keys, so newer snapshots stamp the key on each player.
+  const allianceKeyOf = (p) => p.allianceKey || `${p.state}_${p.allianceTag}`;
+
   // What the charts and tables actually draw.
   const activeAlliances = () => scopedAlliances().filter((a) => state.picked.has(a.key));
 
   const activePlayers = () =>
     state.snapshot.players.filter(
-      (p) => state.picked.has(`${p.state}_${p.allianceTag}`) && state.ranks.has(p.rank)
+      (p) => state.picked.has(allianceKeyOf(p)) && state.ranks.has(p.rank)
     );
 
   const selectAllInScope = () => {
@@ -259,7 +264,7 @@
     const byState = state.chartMode === "state";
     const units = new Map();
     const unitOf = (p) =>
-      byState ? p.state : `${p.state}_${p.allianceTag}`;
+      byState ? p.state : allianceKeyOf(p);
 
     for (const a of alliances) {
       const id = byState ? a.state : a.key;

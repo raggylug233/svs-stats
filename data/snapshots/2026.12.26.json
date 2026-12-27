@@ -232,6 +232,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1498,
    "labyrinthRank": 43,
@@ -247,6 +248,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1760,
    "labyrinthRank": 3,
@@ -262,6 +264,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1714,
    "labyrinthRank": 5,
@@ -277,6 +280,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1626,
    "labyrinthRank": 9,
@@ -292,6 +296,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1505,
    "labyrinthRank": 41,
@@ -307,6 +312,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1768,
    "labyrinthRank": 2,
@@ -322,6 +328,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1592,
    "labyrinthRank": 15,
@@ -337,6 +344,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 476915912,
    "troopsRank": 18,
@@ -350,6 +358,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1428,
    "labyrinthRank": 86,
@@ -365,6 +374,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -375,6 +385,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -385,6 +396,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1497,
    "labyrinthRank": 45,
@@ -400,6 +412,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1542,
    "labyrinthRank": 29,
@@ -415,6 +428,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1493,
    "labyrinthRank": 46,
@@ -430,6 +444,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1489,
    "labyrinthRank": 47,
@@ -445,6 +460,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 507951778,
    "troopsRank": 10,
@@ -458,6 +474,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1473,
    "labyrinthRank": 61,
@@ -473,6 +490,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1507,
    "labyrinthRank": 39
@@ -485,6 +503,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1451,
    "labyrinthRank": 72,
@@ -500,6 +519,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -510,6 +530,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 446915974,
    "troopsRank": 30,
@@ -523,6 +544,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 432389450,
    "troopsRank": 40,
@@ -536,6 +558,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1467,
    "labyrinthRank": 65,
@@ -551,6 +574,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1404,
    "labyrinthRank": 93,
@@ -566,6 +590,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1485,
    "labyrinthRank": 50,
@@ -581,6 +606,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1500,
    "labyrinthRank": 42,
@@ -596,6 +622,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1506,
    "labyrinthRank": 40,
@@ -611,6 +638,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1483,
    "labyrinthRank": 52,
@@ -626,6 +654,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 412308835,
    "troopsRank": 51,
@@ -639,6 +668,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1569,
    "labyrinthRank": 20
@@ -651,6 +681,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -661,6 +692,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 437604289,
    "troopsRank": 35,
@@ -674,6 +706,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -684,6 +717,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1601,
    "labyrinthRank": 13
@@ -696,6 +730,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1515,
    "labyrinthRank": 35,
@@ -711,6 +746,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1527,
    "labyrinthRank": 33
@@ -723,6 +759,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 381189870,
    "troopsRank": 69,
@@ -736,6 +773,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1480,
    "labyrinthRank": 56
@@ -748,6 +786,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1410,
    "labyrinthRank": 90
@@ -760,6 +799,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1442,
    "labyrinthRank": 80
@@ -772,6 +812,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -782,6 +823,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -792,6 +834,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 380881378,
    "troopsRank": 70,
@@ -805,6 +848,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 376273335,
    "troopsRank": 75,
@@ -818,6 +862,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1469,
    "labyrinthRank": 64
@@ -830,6 +875,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1398,
    "labyrinthRank": 97
@@ -842,6 +888,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "troops": 367292208,
    "troopsRank": 81,
@@ -855,6 +902,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -865,6 +913,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -875,6 +924,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1448,
    "labyrinthRank": 77
@@ -887,6 +937,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -897,6 +948,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -907,6 +959,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -917,6 +970,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1444,
    "labyrinthRank": 79
@@ -929,6 +983,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -939,6 +994,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -949,6 +1005,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -959,6 +1016,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -969,6 +1027,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -979,6 +1038,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -989,6 +1049,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1450,
    "labyrinthRank": 74
@@ -1001,6 +1062,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1011,6 +1073,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1021,6 +1084,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1031,6 +1095,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1041,6 +1106,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1051,6 +1117,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1061,6 +1128,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1071,6 +1139,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1081,6 +1150,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1091,6 +1161,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1101,6 +1172,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1111,6 +1183,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1121,6 +1194,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1131,6 +1205,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1141,6 +1216,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1151,6 +1227,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1161,6 +1238,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1171,6 +1249,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1181,6 +1260,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1453,
    "labyrinthRank": 70
@@ -1193,6 +1273,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1203,6 +1284,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1213,6 +1295,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1408,
    "labyrinthRank": 92
@@ -1225,6 +1308,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1235,6 +1319,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1245,6 +1330,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1255,6 +1341,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1265,6 +1352,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1275,6 +1363,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1285,6 +1374,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1295,6 +1385,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1305,6 +1396,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1315,6 +1407,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1325,6 +1418,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1335,6 +1429,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1345,6 +1440,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1355,6 +1451,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1365,6 +1462,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26"
   },
   {
@@ -1375,6 +1473,7 @@
    "alliance": "Vikings",
    "allianceTag": "VKR",
    "state": "3178",
+   "allianceKey": "3178_VKR",
    "date": "2026.12.26",
    "labyrinth": 1702,
    "labyrinthRank": 6,
@@ -1390,6 +1489,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1509,
    "labyrinthRank": 37,
@@ -1405,6 +1505,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1551,
    "labyrinthRank": 24,
@@ -1420,6 +1521,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1556,
    "labyrinthRank": 22,
@@ -1435,6 +1537,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1445,6 +1548,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1409,
    "labyrinthRank": 91,
@@ -1460,6 +1564,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1465,
    "labyrinthRank": 66
@@ -1472,6 +1577,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1482,6 +1588,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1445,
    "labyrinthRank": 78
@@ -1494,6 +1601,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1504,6 +1612,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1514,6 +1623,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1524,6 +1634,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1640,
    "labyrinthRank": 7,
@@ -1539,6 +1650,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1734,
    "labyrinthRank": 4,
@@ -1554,6 +1666,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 504761657,
    "troopsRank": 11,
@@ -1567,6 +1680,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1541,
    "labyrinthRank": 30,
@@ -1582,6 +1696,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1570,
    "labyrinthRank": 19,
@@ -1597,6 +1712,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1574,
    "labyrinthRank": 17,
@@ -1612,6 +1728,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1507,
    "labyrinthRank": 38,
@@ -1627,6 +1744,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1397,
    "labyrinthRank": 98,
@@ -1642,6 +1760,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 447694200,
    "troopsRank": 29,
@@ -1655,6 +1774,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1498,
    "labyrinthRank": 44
@@ -1667,6 +1787,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1402,
    "labyrinthRank": 95
@@ -1679,6 +1800,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 416224355,
    "troopsRank": 46,
@@ -1692,6 +1814,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 412503690,
    "troopsRank": 50,
@@ -1705,6 +1828,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1489,
    "labyrinthRank": 48,
@@ -1720,6 +1844,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 380847368,
    "troopsRank": 71,
@@ -1733,6 +1858,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 372267630,
    "troopsRank": 77,
@@ -1746,6 +1872,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1482,
    "labyrinthRank": 54
@@ -1758,6 +1885,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 361187970,
    "troopsRank": 86,
@@ -1771,6 +1899,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1781,6 +1910,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1791,6 +1921,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1801,6 +1932,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1811,6 +1943,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1475,
    "labyrinthRank": 60
@@ -1823,6 +1956,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1833,6 +1967,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1449,
    "labyrinthRank": 76
@@ -1845,6 +1980,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1549,
    "labyrinthRank": 27
@@ -1857,6 +1993,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1867,6 +2004,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1877,6 +2015,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1421,
    "labyrinthRank": 88
@@ -1889,6 +2028,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "labyrinth": 1436,
    "labyrinthRank": 82
@@ -1901,6 +2041,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1911,6 +2052,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1921,6 +2063,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1931,6 +2074,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1941,6 +2085,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1951,6 +2096,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1961,6 +2107,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1971,6 +2118,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1981,6 +2129,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -1991,6 +2140,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2001,6 +2151,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2011,6 +2162,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2021,6 +2173,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2031,6 +2184,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2041,6 +2195,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2051,6 +2206,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2061,6 +2217,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2071,6 +2228,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2081,6 +2239,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2091,6 +2250,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2101,6 +2261,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2111,6 +2272,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2121,6 +2283,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2131,6 +2294,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2141,6 +2305,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2151,6 +2316,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2161,6 +2327,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2171,6 +2338,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2181,6 +2349,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2191,6 +2360,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2201,6 +2371,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2211,6 +2382,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2221,6 +2393,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2231,6 +2404,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2241,6 +2415,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2251,6 +2426,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2261,6 +2437,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2271,6 +2448,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2281,6 +2459,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2291,6 +2470,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2301,6 +2481,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2311,6 +2492,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2321,6 +2503,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2331,6 +2514,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2341,6 +2525,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2351,6 +2536,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2361,6 +2547,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2371,6 +2558,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2381,6 +2569,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2391,6 +2580,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2401,6 +2591,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2411,6 +2602,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2421,6 +2613,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26",
    "troops": 402733556,
    "troopsRank": 55,
@@ -2434,6 +2627,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2444,6 +2638,7 @@
    "alliance": "DevilsAdvocates",
    "allianceTag": "SIN",
    "state": "3178",
+   "allianceKey": "3178_SIN",
    "date": "2026.12.26"
   },
   {
@@ -2454,6 +2649,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1478,
    "labyrinthRank": 58,
@@ -2469,6 +2665,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1859,
    "labyrinthRank": 1,
@@ -2484,6 +2681,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1599,
    "labyrinthRank": 14,
@@ -2499,6 +2697,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1547,
    "labyrinthRank": 28,
@@ -2514,6 +2713,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1526,
    "labyrinthRank": 34,
@@ -2529,6 +2729,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1455,
    "labyrinthRank": 69,
@@ -2544,6 +2745,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 436626039,
    "troopsRank": 37,
@@ -2557,6 +2759,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1513,
    "labyrinthRank": 36,
@@ -2572,6 +2775,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2582,6 +2786,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 400269100,
    "troopsRank": 56,
@@ -2595,6 +2800,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1450,
    "labyrinthRank": 73
@@ -2607,6 +2813,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2617,6 +2824,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2627,6 +2835,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1479,
    "labyrinthRank": 57,
@@ -2642,6 +2851,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1470,
    "labyrinthRank": 62,
@@ -2657,6 +2867,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1617,
    "labyrinthRank": 11,
@@ -2672,6 +2883,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 471980892,
    "troopsRank": 22,
@@ -2685,6 +2897,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 436783438,
    "troopsRank": 36,
@@ -2698,6 +2911,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1469,
    "labyrinthRank": 63,
@@ -2713,6 +2927,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1428,
    "labyrinthRank": 87,
@@ -2728,6 +2943,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1574,
    "labyrinthRank": 18,
@@ -2743,6 +2959,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 358053775,
    "troopsRank": 95,
@@ -2756,6 +2973,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1440,
    "labyrinthRank": 81
@@ -2768,6 +2986,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 386747162,
    "troopsRank": 65,
@@ -2781,6 +3000,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 384064564,
    "troopsRank": 66,
@@ -2794,6 +3014,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 355430100,
    "troopsRank": 99,
@@ -2807,6 +3028,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2817,6 +3039,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 359406090,
    "troopsRank": 91,
@@ -2830,6 +3053,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1414,
    "labyrinthRank": 89,
@@ -2845,6 +3069,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2855,6 +3080,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "troops": 364435440,
    "troopsRank": 84,
@@ -2868,6 +3094,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2878,6 +3105,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2888,6 +3116,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2898,6 +3127,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2908,6 +3138,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2918,6 +3149,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2928,6 +3160,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2938,6 +3171,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2948,6 +3182,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2958,6 +3193,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2968,6 +3204,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2978,6 +3215,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2988,6 +3226,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -2998,6 +3237,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3008,6 +3248,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3018,6 +3259,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3028,6 +3270,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3038,6 +3281,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3048,6 +3292,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3058,6 +3303,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3068,6 +3314,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3078,6 +3325,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3088,6 +3336,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3098,6 +3347,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3108,6 +3358,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3118,6 +3369,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3128,6 +3380,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3138,6 +3391,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3148,6 +3402,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3158,6 +3413,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3168,6 +3424,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3178,6 +3435,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3188,6 +3446,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3198,6 +3457,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3208,6 +3468,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3218,6 +3479,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3228,6 +3490,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3238,6 +3501,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3248,6 +3512,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3258,6 +3523,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3268,6 +3534,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3278,6 +3545,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3288,6 +3556,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3298,6 +3567,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3308,6 +3578,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3318,6 +3589,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3328,6 +3600,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26",
    "labyrinth": 1451,
    "labyrinthRank": 71
@@ -3340,6 +3613,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3350,6 +3624,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3360,6 +3635,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3370,6 +3646,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3380,6 +3657,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3390,6 +3668,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3400,6 +3679,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3410,6 +3690,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3420,6 +3701,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3430,6 +3712,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3440,6 +3723,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3450,6 +3734,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3460,6 +3745,7 @@
    "alliance": "東都",
    "allianceTag": "TTC",
    "state": "3178",
+   "allianceKey": "3178_TTC",
    "date": "2026.12.26"
   },
   {
@@ -3470,6 +3756,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1487,
    "labyrinthRank": 49
@@ -3482,6 +3769,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1576,
    "labyrinthRank": 16,
@@ -3497,6 +3785,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "troops": 498763865,
    "troopsRank": 13,
@@ -3510,6 +3799,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1429,
    "labyrinthRank": 85,
@@ -3525,6 +3815,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1554,
    "labyrinthRank": 23,
@@ -3540,6 +3831,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1484,
    "labyrinthRank": 51,
@@ -3555,6 +3847,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1398,
    "labyrinthRank": 96,
@@ -3570,6 +3863,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1541,
    "labyrinthRank": 31,
@@ -3585,6 +3879,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1533,
    "labyrinthRank": 32,
@@ -3600,6 +3895,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "troops": 394231542,
    "troopsRank": 62,
@@ -3613,6 +3909,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3623,6 +3920,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1568,
    "labyrinthRank": 21,
@@ -3638,6 +3936,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1617,
    "labyrinthRank": 12,
@@ -3653,6 +3952,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1449,
    "labyrinthRank": 75,
@@ -3668,6 +3968,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "troops": 428126620,
    "troopsRank": 43,
@@ -3681,6 +3982,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1461,
    "labyrinthRank": 68,
@@ -3696,6 +3998,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1631,
    "labyrinthRank": 8
@@ -3708,6 +4011,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3718,6 +4022,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1620,
    "labyrinthRank": 10
@@ -3730,6 +4035,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3740,6 +4046,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3750,6 +4057,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3760,6 +4068,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3770,6 +4079,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3780,6 +4090,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3790,6 +4101,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3800,6 +4112,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3810,6 +4123,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3820,6 +4134,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3830,6 +4145,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3840,6 +4156,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3850,6 +4167,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3860,6 +4178,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3870,6 +4189,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3880,6 +4200,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3890,6 +4211,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3900,6 +4222,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3910,6 +4233,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3920,6 +4244,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3930,6 +4255,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3940,6 +4266,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3950,6 +4277,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3960,6 +4288,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3970,6 +4299,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3980,6 +4310,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -3990,6 +4321,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4000,6 +4332,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4010,6 +4343,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4020,6 +4354,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4030,6 +4365,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4040,6 +4376,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4050,6 +4387,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4060,6 +4398,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4070,6 +4409,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4080,6 +4420,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4090,6 +4431,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4100,6 +4442,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4110,6 +4453,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4120,6 +4464,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4130,6 +4475,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4140,6 +4486,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4150,6 +4497,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4160,6 +4508,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4170,6 +4519,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4180,6 +4530,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4190,6 +4541,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4200,6 +4552,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4210,6 +4563,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4220,6 +4574,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4230,6 +4585,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4240,6 +4596,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4250,6 +4607,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4260,6 +4618,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4270,6 +4629,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4280,6 +4640,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4290,6 +4651,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4300,6 +4662,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4310,6 +4673,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4320,6 +4684,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4330,6 +4695,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4340,6 +4706,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4350,6 +4717,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4360,6 +4728,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4370,6 +4739,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4380,6 +4750,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4390,6 +4761,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4400,6 +4772,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26",
    "labyrinth": 1482,
    "labyrinthRank": 53
@@ -4412,6 +4785,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4422,6 +4796,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4432,6 +4807,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4442,6 +4818,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4452,6 +4829,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4462,6 +4840,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4472,6 +4851,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4482,6 +4862,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4492,6 +4873,7 @@
    "alliance": "Aliens",
    "allianceTag": "UFO",
    "state": "3178",
+   "allianceKey": "3178_UFO",
    "date": "2026.12.26"
   },
   {
@@ -4502,6 +4884,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4512,6 +4895,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26",
    "labyrinth": 1550,
    "labyrinthRank": 25,
@@ -4527,6 +4911,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26",
    "labyrinth": 1396,
    "labyrinthRank": 99,
@@ -4542,6 +4927,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26",
    "labyrinth": 1478,
    "labyrinthRank": 59
@@ -4554,6 +4940,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26",
    "troops": 369950470,
    "troopsRank": 80,
@@ -4567,6 +4954,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26",
    "troops": 359449067,
    "troopsRank": 90,
@@ -4580,6 +4968,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4590,6 +4979,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4600,6 +4990,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4610,6 +5001,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4620,6 +5012,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4630,6 +5023,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4640,6 +5034,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4650,6 +5045,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4660,6 +5056,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4670,6 +5067,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4680,6 +5078,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4690,6 +5089,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4700,6 +5100,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4710,6 +5111,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4720,6 +5122,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4730,6 +5133,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4740,6 +5144,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4750,6 +5155,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4760,6 +5166,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4770,6 +5177,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4780,6 +5188,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4790,6 +5199,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4800,6 +5210,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4810,6 +5221,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4820,6 +5232,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4830,6 +5243,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4840,6 +5254,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4850,6 +5265,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4860,6 +5276,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4870,6 +5287,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4880,6 +5298,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4890,6 +5309,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4900,6 +5320,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4910,6 +5331,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4920,6 +5342,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4930,6 +5353,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4940,6 +5364,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4950,6 +5375,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4960,6 +5386,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4970,6 +5397,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4980,6 +5408,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -4990,6 +5419,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5000,6 +5430,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5010,6 +5441,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5020,6 +5452,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5030,6 +5463,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5040,6 +5474,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5050,6 +5485,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5060,6 +5496,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5070,6 +5507,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5080,6 +5518,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5090,6 +5529,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5100,6 +5540,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5110,6 +5551,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5120,6 +5562,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5130,6 +5573,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5140,6 +5584,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5150,6 +5595,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5160,6 +5606,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5170,6 +5617,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5180,6 +5628,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5190,6 +5639,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5200,6 +5650,7 @@
    "alliance": "東都Academy",
    "allianceTag": "Ttc",
    "state": "3178",
+   "allianceKey": "3178_TTCA",
    "date": "2026.12.26"
   },
   {
@@ -5210,6 +5661,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5220,6 +5672,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26",
    "labyrinth": 1465,
    "labyrinthRank": 67,
@@ -5235,6 +5688,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26",
    "labyrinth": 1403,
    "labyrinthRank": 94
@@ -5247,6 +5701,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5257,6 +5712,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26",
    "labyrinth": 1433,
    "labyrinthRank": 83,
@@ -5272,6 +5728,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26",
    "troops": 379811730,
    "troopsRank": 72,
@@ -5285,6 +5742,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5295,6 +5753,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5305,6 +5764,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5315,6 +5775,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5325,6 +5786,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5335,6 +5797,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5345,6 +5808,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5355,6 +5819,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5365,6 +5830,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5375,6 +5841,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5385,6 +5852,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5395,6 +5863,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5405,6 +5874,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5415,6 +5885,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5425,6 +5896,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5435,6 +5907,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5445,6 +5918,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5455,6 +5929,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5465,6 +5940,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5475,6 +5951,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5485,6 +5962,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5495,6 +5973,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5505,6 +5984,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5515,6 +5995,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5525,6 +6006,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5535,6 +6017,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5545,6 +6028,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5555,6 +6039,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5565,6 +6050,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5575,6 +6061,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5585,6 +6072,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5595,6 +6083,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5605,6 +6094,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5615,6 +6105,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5625,6 +6116,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5635,6 +6127,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5645,6 +6138,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5655,6 +6149,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5665,6 +6160,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5675,6 +6171,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5685,6 +6182,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5695,6 +6193,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5705,6 +6204,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5715,6 +6215,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5725,6 +6226,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5735,6 +6237,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5745,6 +6248,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5755,6 +6259,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5765,6 +6270,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5775,6 +6281,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5785,6 +6292,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5795,6 +6303,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5805,6 +6314,7 @@
    "alliance": "TheEternalArt",
    "allianceTag": "TEA",
    "state": "3178",
+   "allianceKey": "3178_TEA",
    "date": "2026.12.26"
   },
   {
@@ -5815,6 +6325,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1948,
    "labyrinthRank": 1,
@@ -5830,6 +6341,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1744,
    "labyrinthRank": 2,
@@ -5845,6 +6357,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1640,
    "labyrinthRank": 5,
@@ -5860,6 +6373,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1618,
    "labyrinthRank": 6,
@@ -5875,6 +6389,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1458,
    "labyrinthRank": 17,
@@ -5890,6 +6405,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1469,
    "labyrinthRank": 14,
@@ -5905,6 +6421,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1305,
    "labyrinthRank": 34,
@@ -5920,6 +6437,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1446,
    "labyrinthRank": 18,
@@ -5935,6 +6453,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1329,
    "labyrinthRank": 33,
@@ -5950,6 +6469,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -5960,6 +6480,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1295,
    "labyrinthRank": 36,
@@ -5975,6 +6496,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1335,
    "labyrinthRank": 32,
@@ -5990,6 +6512,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1514,
    "labyrinthRank": 8,
@@ -6005,6 +6528,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1408,
    "labyrinthRank": 22,
@@ -6020,6 +6544,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1504,
    "labyrinthRank": 9,
@@ -6035,6 +6560,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1349,
    "labyrinthRank": 30,
@@ -6050,6 +6576,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1399,
    "labyrinthRank": 23,
@@ -6065,6 +6592,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1375,
    "labyrinthRank": 26,
@@ -6080,6 +6608,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1164,
    "labyrinthRank": 68,
@@ -6095,6 +6624,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1434,
    "labyrinthRank": 19,
@@ -6110,6 +6640,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1466,
    "labyrinthRank": 15,
@@ -6125,6 +6656,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1238,
    "labyrinthRank": 48,
@@ -6140,6 +6672,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1691,
    "labyrinthRank": 4,
@@ -6155,6 +6688,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1222,
    "labyrinthRank": 51,
@@ -6170,6 +6704,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1116,
    "labyrinthRank": 87,
@@ -6185,6 +6720,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1349,
    "labyrinthRank": 31,
@@ -6200,6 +6736,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1205,
    "labyrinthRank": 57,
@@ -6215,6 +6752,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1379,
    "labyrinthRank": 24,
@@ -6230,6 +6768,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1378,
    "labyrinthRank": 25,
@@ -6245,6 +6784,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1362,
    "labyrinthRank": 29,
@@ -6260,6 +6800,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1232,
    "labyrinthRank": 50,
@@ -6275,6 +6816,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1296,
    "labyrinthRank": 35,
@@ -6290,6 +6832,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "troops": 267289965,
    "troopsRank": 52,
@@ -6303,6 +6846,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1371,
    "labyrinthRank": 27,
@@ -6318,6 +6862,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "troops": 250124102,
    "troopsRank": 62,
@@ -6331,6 +6876,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "troops": 277173829,
    "troopsRank": 50,
@@ -6344,6 +6890,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1207,
    "labyrinthRank": 55,
@@ -6359,6 +6906,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1143,
    "labyrinthRank": 77,
@@ -6374,6 +6922,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1242,
    "labyrinthRank": 46,
@@ -6389,6 +6938,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1129,
    "labyrinthRank": 83,
@@ -6404,6 +6954,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1137,
    "labyrinthRank": 81,
@@ -6419,6 +6970,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1109,
    "labyrinthRank": 91,
@@ -6434,6 +6986,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1291,
    "labyrinthRank": 37,
@@ -6449,6 +7002,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1159,
    "labyrinthRank": 70,
@@ -6464,6 +7018,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1089,
    "labyrinthRank": 100,
@@ -6479,6 +7034,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1107,
    "labyrinthRank": 92
@@ -6491,6 +7047,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "troops": 245467298,
    "troopsRank": 65,
@@ -6504,6 +7061,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6514,6 +7072,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "troops": 211808793,
    "troopsRank": 83,
@@ -6527,6 +7086,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1214,
    "labyrinthRank": 54
@@ -6539,6 +7099,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1243,
    "labyrinthRank": 45
@@ -6551,6 +7112,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1110,
    "labyrinthRank": 90,
@@ -6566,6 +7128,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6576,6 +7139,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1174,
    "labyrinthRank": 63
@@ -6588,6 +7152,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6598,6 +7163,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6608,6 +7174,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6618,6 +7185,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1268,
    "labyrinthRank": 40,
@@ -6633,6 +7201,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1239,
    "labyrinthRank": 47,
@@ -6648,6 +7217,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1171,
    "labyrinthRank": 65,
@@ -6663,6 +7233,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "troops": 249662192,
    "troopsRank": 63,
@@ -6676,6 +7247,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1222,
    "labyrinthRank": 52,
@@ -6691,6 +7263,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1103,
    "labyrinthRank": 95,
@@ -6706,6 +7279,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "troops": 203068408,
    "troopsRank": 91,
@@ -6719,6 +7293,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6729,6 +7304,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1138,
    "labyrinthRank": 80
@@ -6741,6 +7317,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1257,
    "labyrinthRank": 41
@@ -6753,6 +7330,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6763,6 +7341,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1128,
    "labyrinthRank": 85
@@ -6775,6 +7354,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6785,6 +7365,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6795,6 +7376,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6805,6 +7387,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6815,6 +7398,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6825,6 +7409,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6835,6 +7420,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6845,6 +7431,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6855,6 +7442,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6865,6 +7453,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6875,6 +7464,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6885,6 +7475,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6895,6 +7486,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6905,6 +7497,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6915,6 +7508,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6925,6 +7519,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6935,6 +7530,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6945,6 +7541,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6955,6 +7552,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6965,6 +7563,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26",
    "labyrinth": 1585,
    "labyrinthRank": 7,
@@ -6980,6 +7579,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -6990,6 +7590,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7000,6 +7601,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7010,6 +7612,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7020,6 +7623,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7030,6 +7634,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7040,6 +7645,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7050,6 +7656,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7060,6 +7667,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7070,6 +7678,7 @@
    "alliance": "ShadowEmpire",
    "allianceTag": "SHE",
    "state": "3187",
+   "allianceKey": "3187_SHE",
    "date": "2026.12.26"
   },
   {
@@ -7080,6 +7689,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1469,
    "labyrinthRank": 13,
@@ -7095,6 +7705,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1470,
    "labyrinthRank": 11,
@@ -7110,6 +7721,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1477,
    "labyrinthRank": 10,
@@ -7125,6 +7737,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1236,
    "labyrinthRank": 49,
@@ -7140,6 +7753,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7150,6 +7764,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7160,6 +7775,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7170,6 +7786,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1365,
    "labyrinthRank": 28,
@@ -7185,6 +7802,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1466,
    "labyrinthRank": 16,
@@ -7200,6 +7818,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1412,
    "labyrinthRank": 21,
@@ -7215,6 +7834,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1420,
    "labyrinthRank": 20
@@ -7227,6 +7847,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1271,
    "labyrinthRank": 39,
@@ -7242,6 +7863,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "troops": 321001981,
    "troopsRank": 35,
@@ -7255,6 +7877,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1167,
    "labyrinthRank": 67,
@@ -7270,6 +7893,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1158,
    "labyrinthRank": 71,
@@ -7285,6 +7909,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1245,
    "labyrinthRank": 44,
@@ -7300,6 +7925,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1121,
    "labyrinthRank": 86,
@@ -7315,6 +7941,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1151,
    "labyrinthRank": 75,
@@ -7330,6 +7957,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7340,6 +7968,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "troops": 237573478,
    "troopsRank": 70,
@@ -7353,6 +7982,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1169,
    "labyrinthRank": 66,
@@ -7368,6 +7998,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1143,
    "labyrinthRank": 76,
@@ -7383,6 +8014,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "troops": 207304656,
    "troopsRank": 85,
@@ -7396,6 +8028,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1114,
    "labyrinthRank": 89,
@@ -7411,6 +8044,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7421,6 +8055,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7431,6 +8066,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "troops": 201336250,
    "troopsRank": 94,
@@ -7444,6 +8080,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1099,
    "labyrinthRank": 97
@@ -7456,6 +8093,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7466,6 +8104,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26",
    "labyrinth": 1218,
    "labyrinthRank": 53
@@ -7478,6 +8117,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7488,6 +8128,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7498,6 +8139,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7508,6 +8150,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7518,6 +8161,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7528,6 +8172,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7538,6 +8183,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7548,6 +8194,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7558,6 +8205,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7568,6 +8216,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7578,6 +8227,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7588,6 +8238,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7598,6 +8249,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7608,6 +8260,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7618,6 +8271,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7628,6 +8282,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7638,6 +8293,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7648,6 +8304,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7658,6 +8315,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7668,6 +8326,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7678,6 +8337,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7688,6 +8348,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7698,6 +8359,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7708,6 +8370,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7718,6 +8381,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7728,6 +8392,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7738,6 +8403,7 @@
    "alliance": "Polaris",
    "allianceTag": "PLR",
    "state": "3187",
+   "allianceKey": "3187_PLR",
    "date": "2026.12.26"
   },
   {
@@ -7748,6 +8414,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1256,
    "labyrinthRank": 42,
@@ -7763,6 +8430,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1692,
    "labyrinthRank": 3,
@@ -7778,6 +8446,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1116,
    "labyrinthRank": 88,
@@ -7793,6 +8462,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1139,
    "labyrinthRank": 78,
@@ -7808,6 +8478,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1106,
    "labyrinthRank": 93,
@@ -7823,6 +8494,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "troops": 199224210,
    "troopsRank": 96,
@@ -7836,6 +8508,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -7846,6 +8519,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1154,
    "labyrinthRank": 74
@@ -7858,6 +8532,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -7868,6 +8543,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -7878,6 +8554,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -7888,6 +8565,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -7898,6 +8576,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1171,
    "labyrinthRank": 64,
@@ -7913,6 +8592,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "troops": 292990803,
    "troopsRank": 45,
@@ -7926,6 +8606,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "troops": 217785051,
    "troopsRank": 79,
@@ -7939,6 +8620,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "troops": 195923702,
    "troopsRank": 99,
@@ -7952,6 +8634,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -7962,6 +8645,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "troops": 224475710,
    "troopsRank": 73,
@@ -7975,6 +8659,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -7985,6 +8670,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1129,
    "labyrinthRank": 84
@@ -7997,6 +8683,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8007,6 +8694,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8017,6 +8705,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8027,6 +8716,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8037,6 +8727,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8047,6 +8738,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8057,6 +8749,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26",
    "labyrinth": 1092,
    "labyrinthRank": 98
@@ -8069,6 +8762,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8079,6 +8773,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8089,6 +8784,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8099,6 +8795,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8109,6 +8806,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8119,6 +8817,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8129,6 +8828,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8139,6 +8839,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8149,6 +8850,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8159,6 +8861,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8169,6 +8872,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8179,6 +8883,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8189,6 +8894,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8199,6 +8905,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8209,6 +8916,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8219,6 +8927,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8229,6 +8938,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8239,6 +8949,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8249,6 +8960,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8259,6 +8971,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8269,6 +8982,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8279,6 +8993,7 @@
    "alliance": "Empire",
    "allianceTag": "EMP",
    "state": "3187",
+   "allianceKey": "3187_EMP",
    "date": "2026.12.26"
   },
   {
@@ -8289,6 +9004,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26",
    "labyrinth": 1089,
    "labyrinthRank": 99,
@@ -8304,6 +9020,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26",
    "labyrinth": 1154,
    "labyrinthRank": 73,
@@ -8319,6 +9036,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8329,6 +9047,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8339,6 +9058,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8349,6 +9069,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26",
    "labyrinth": 1205,
    "labyrinthRank": 56,
@@ -8364,6 +9085,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26",
    "labyrinth": 1250,
    "labyrinthRank": 43,
@@ -8379,6 +9101,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8389,6 +9112,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8399,6 +9123,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8409,6 +9134,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8419,6 +9145,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8429,6 +9156,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8439,6 +9167,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8449,6 +9178,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8459,6 +9189,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8469,6 +9200,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8479,6 +9211,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8489,6 +9222,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8499,6 +9233,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8509,6 +9244,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8519,6 +9255,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8529,6 +9266,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8539,6 +9277,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8549,6 +9288,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8559,6 +9299,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8569,6 +9310,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8579,6 +9321,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8589,6 +9332,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8599,6 +9343,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8609,6 +9354,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8619,6 +9365,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8629,6 +9376,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8639,6 +9387,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8649,6 +9398,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8659,6 +9409,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8669,6 +9420,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8679,6 +9431,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8689,6 +9442,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8699,6 +9453,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8709,6 +9464,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8719,6 +9475,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8729,6 +9486,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8739,6 +9497,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8749,6 +9508,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8759,6 +9519,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8769,6 +9530,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8779,6 +9541,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8789,6 +9552,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8799,6 +9563,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8809,6 +9574,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8819,6 +9585,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8829,6 +9596,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8839,6 +9607,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8849,6 +9618,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8859,6 +9629,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8869,6 +9640,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8879,6 +9651,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8889,6 +9662,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8899,6 +9673,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8909,6 +9684,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8919,6 +9695,7 @@
    "alliance": "蛤",
    "allianceTag": "HUH",
    "state": "3187",
+   "allianceKey": "3187_HUH",
    "date": "2026.12.26"
   },
   {
@@ -8929,6 +9706,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -8939,6 +9717,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26",
    "troops": 206099088,
    "troopsRank": 89,
@@ -8952,6 +9731,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26",
    "troops": 221534339,
    "troopsRank": 76,
@@ -8965,6 +9745,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -8975,6 +9756,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -8985,6 +9767,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -8995,6 +9778,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9005,6 +9789,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26",
    "labyrinth": 1155,
    "labyrinthRank": 72
@@ -9017,6 +9802,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9027,6 +9813,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9037,6 +9824,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9047,6 +9835,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9057,6 +9846,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9067,6 +9857,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9077,6 +9868,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9087,6 +9879,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9097,6 +9890,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9107,6 +9901,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9117,6 +9912,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9127,6 +9923,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9137,6 +9934,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9147,6 +9945,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9157,6 +9956,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9167,6 +9967,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9177,6 +9978,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9187,6 +9989,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9197,6 +10000,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9207,6 +10011,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9217,6 +10022,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9227,6 +10033,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9237,6 +10044,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9247,6 +10055,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9257,6 +10066,7 @@
    "alliance": "ArcticTheEternal",
    "allianceTag": "FIO",
    "state": "3187",
+   "allianceKey": "3187_FIO",
    "date": "2026.12.26"
   },
   {
@@ -9267,6 +10077,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9277,6 +10088,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9287,6 +10099,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9297,6 +10110,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9307,6 +10121,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9317,6 +10132,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9327,6 +10143,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9337,6 +10154,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9347,6 +10165,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9357,6 +10176,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9367,6 +10187,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9377,6 +10198,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26",
    "labyrinth": 1282,
    "labyrinthRank": 38
@@ -9389,6 +10211,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9399,6 +10222,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9409,6 +10233,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9419,6 +10244,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9429,6 +10255,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9439,6 +10266,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9449,6 +10277,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9459,6 +10288,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9469,6 +10299,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9479,6 +10310,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9489,6 +10321,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9499,6 +10332,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9509,6 +10343,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9519,6 +10354,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9529,6 +10365,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9539,6 +10376,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9549,6 +10387,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9559,6 +10398,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9569,6 +10409,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9579,6 +10420,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9589,6 +10431,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9599,6 +10442,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9609,6 +10453,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9619,6 +10464,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   },
   {
@@ -9629,6 +10475,7 @@
    "alliance": "LittleFio",
    "allianceTag": "Fio",
    "state": "3187",
+   "allianceKey": "3187_FIOL",
    "date": "2026.12.26"
   }
  ],
