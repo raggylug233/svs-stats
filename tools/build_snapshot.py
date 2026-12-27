@@ -330,15 +330,17 @@ ALLIANCES = {
     # the members and runs 0.1-2% above their sum, so the truncation check
     # would only ever fail. SHE and EMP each listed one empty placeholder member
     # (no id, power 0); it is dropped and memberCount counts real members.
-    # Scope: every alliance over 10B power in each state (by get_kingdom); the
-    # next one down in 3187, [HUH], is 5.5B.
+    # Scope: every alliance over 10B power in each state (by get_kingdom), and
+    # in 3187 the top 6 by power, which adds HUH, FIO and Fio (fetched at
+    # 03:38Z, about 3h after the rest).
     # Labyrinth boards (get_kingdom_leaderboard type 20) are wosoracle's cached
     # copies from 12:57Z (3187) and 14:40Z (3178) on Dec 26, ~10h older than the
     # rosters. Board entries were matched to roster players by player id and
     # take the roster's current tag and name, so renames since then (Santa
     # Scham -> Schamser, Shrek -> Priest SHREK) and ⓋⒶⒹⒺⓇ, listed
     # alliance-less on the board but now in SHE, still join.
-    # 3178_TTCA is [Ttc]東都Academy -- keyed apart from [TTC] so the file names
+    # 3178_TTCA is [Ttc]東都Academy and 3187_FIOL is [Fio]LittleFio -- keyed
+    # apart from [TTC] and [FIO] so the file names
     # don't collide on case-insensitive filesystems.
     "3178_VKR": {
         "tag": "VKR", "name": "Vikings", "state": "3178",
@@ -384,6 +386,21 @@ ALLIANCES = {
         "tag": "EMP", "name": "Empire", "state": "3187",
         "memberCount": 49, "memberCapacity": 100,
         "source": "wosoracle", "fetchedAt": "2026-12-27T00:24:47Z",
+    },
+    "3187_HUH": {
+        "tag": "HUH", "name": "蛤", "state": "3187",
+        "memberCount": 62, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T03:38:13Z",
+    },
+    "3187_FIO": {
+        "tag": "FIO", "name": "ArcticTheEternal", "state": "3187",
+        "memberCount": 33, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T03:38:13Z",
+    },
+    "3187_FIOL": {
+        "tag": "Fio", "name": "LittleFio", "state": "3187",
+        "memberCount": 37, "memberCapacity": 100,
+        "source": "wosoracle", "fetchedAt": "2026-12-27T03:38:13Z",
     },
  },
 }

@@ -4,7 +4,7 @@
   "3178",
   "3187"
  ],
- "playerCount": 715,
+ "playerCount": 847,
  "alliances": [
   {
    "tag": "VKR",
@@ -167,6 +167,60 @@
     "R1": 0
    },
    "totalPower": 10743347847
+  },
+  {
+   "tag": "HUH",
+   "name": "蛤",
+   "state": "3187",
+   "memberCount": 62,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T03:38:13Z",
+   "key": "3187_HUH",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 4,
+    "R3": 21,
+    "R2": 2,
+    "R1": 34
+   },
+   "totalPower": 5454175757
+  },
+  {
+   "tag": "FIO",
+   "name": "ArcticTheEternal",
+   "state": "3187",
+   "memberCount": 33,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T03:38:13Z",
+   "key": "3187_FIO",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 1,
+    "R3": 5,
+    "R2": 0,
+    "R1": 26
+   },
+   "totalPower": 3537252174
+  },
+  {
+   "tag": "Fio",
+   "name": "LittleFio",
+   "state": "3187",
+   "memberCount": 37,
+   "memberCapacity": 100,
+   "source": "wosoracle",
+   "fetchedAt": "2026-12-27T03:38:13Z",
+   "key": "3187_FIOL",
+   "rankCounts": {
+    "R5": 1,
+    "R4": 0,
+    "R3": 2,
+    "R2": 8,
+    "R1": 26
+   },
+   "totalPower": 2635063030
   }
  ],
  "players": [
@@ -7675,6 +7729,1338 @@
    "furnace": "f28",
    "alliance": "Empire",
    "allianceTag": "EMP",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "jengan",
+   "power": 487987834,
+   "rank": "R5",
+   "furnace": "fc8",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26",
+   "labyrinth": 1089,
+   "labyrinthRank": 99
+  },
+  {
+   "chiefName": "Maddox",
+   "power": 458379335,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26",
+   "labyrinth": 1154,
+   "labyrinthRank": 73
+  },
+  {
+   "chiefName": "Mandy",
+   "power": 286653279,
+   "rank": "R4",
+   "furnace": "fc4",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ABODE1Hurricane",
+   "power": 254578401,
+   "rank": "R4",
+   "furnace": "fc6",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "清澄飛雪",
+   "power": 144352308,
+   "rank": "R4",
+   "furnace": "fc2",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "NELSON",
+   "power": 368419532,
+   "rank": "R3",
+   "furnace": "fc8",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26",
+   "labyrinth": 1205,
+   "labyrinthRank": 56
+  },
+  {
+   "chiefName": "Door桑",
+   "power": 363364310,
+   "rank": "R3",
+   "furnace": "fc9",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26",
+   "labyrinth": 1250,
+   "labyrinthRank": 43
+  },
+  {
+   "chiefName": "Vioolletha",
+   "power": 275822471,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Andrei",
+   "power": 271315742,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "coolman",
+   "power": 245970512,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord719475169",
+   "power": 235143152,
+   "rank": "R3",
+   "furnace": "fc5",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Songo",
+   "power": 228688333,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ninartc",
+   "power": 197455436,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Король игр",
+   "power": 182519969,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Spadgeri 31",
+   "power": 151381415,
+   "rank": "R3",
+   "furnace": "fc4",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ajax",
+   "power": 141144674,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fantanchik_s",
+   "power": 121956878,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Wąskigrzyb",
+   "power": 91892687,
+   "rank": "R3",
+   "furnace": "fc2",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "mamamoblue",
+   "power": 53284811,
+   "rank": "R3",
+   "furnace": "f29",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sultan saif",
+   "power": 49850298,
+   "rank": "R3",
+   "furnace": "f29",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "WatsonReborn",
+   "power": 33354684,
+   "rank": "R3",
+   "furnace": "f27",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "sol",
+   "power": 31482029,
+   "rank": "R3",
+   "furnace": "f25",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DoctorStrange",
+   "power": 29747421,
+   "rank": "R3",
+   "furnace": "f26",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ayşem",
+   "power": 13581515,
+   "rank": "R3",
+   "furnace": "f23",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Helen妍妍",
+   "power": 10547176,
+   "rank": "R3",
+   "furnace": "f21",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ALBEEK",
+   "power": 7606117,
+   "rank": "R3",
+   "furnace": "f22",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Bebei",
+   "power": 73223350,
+   "rank": "R2",
+   "furnace": "f30",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "sajjad 1994",
+   "power": 44512489,
+   "rank": "R2",
+   "furnace": "f28",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Jules",
+   "power": 123079176,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "地瓜球",
+   "power": 91806111,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "還好啦",
+   "power": 88119842,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "scubaa",
+   "power": 86086861,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AAA6660",
+   "power": 37422979,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "過嶺小薇",
+   "power": 35492458,
+   "rank": "R1",
+   "furnace": "f27",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "cero absoluto",
+   "power": 23947949,
+   "rank": "R1",
+   "furnace": "f25",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "OTHMAN",
+   "power": 22351043,
+   "rank": "R1",
+   "furnace": "f23",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "صلاح كن",
+   "power": 17298429,
+   "rank": "R1",
+   "furnace": "f25",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Gojo sataru",
+   "power": 11268031,
+   "rank": "R1",
+   "furnace": "f22",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ghosty",
+   "power": 9368796,
+   "rank": "R1",
+   "furnace": "f23",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Azula",
+   "power": 7649141,
+   "rank": "R1",
+   "furnace": "f21",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Ayazı",
+   "power": 5192020,
+   "rank": "R1",
+   "furnace": "f20",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Renan",
+   "power": 4440232,
+   "rank": "R1",
+   "furnace": "f20",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord520011547",
+   "power": 3726677,
+   "rank": "R1",
+   "furnace": "f18",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lonelyguy501",
+   "power": 3463432,
+   "rank": "R1",
+   "furnace": "f21",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kral artur 2",
+   "power": 3270866,
+   "rank": "R1",
+   "furnace": "f19",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord521535563",
+   "power": 2842949,
+   "rank": "R1",
+   "furnace": "f20",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord748612494",
+   "power": 2799214,
+   "rank": "R1",
+   "furnace": "f17",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Igor_RJ81",
+   "power": 2768741,
+   "rank": "R1",
+   "furnace": "f11",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord517930350",
+   "power": 2668014,
+   "rank": "R1",
+   "furnace": "f19",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord519749440",
+   "power": 2012515,
+   "rank": "R1",
+   "furnace": "f13",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord517127379",
+   "power": 1854720,
+   "rank": "R1",
+   "furnace": "f11",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ka224400",
+   "power": 1661926,
+   "rank": "R1",
+   "furnace": "f12",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lanyun",
+   "power": 1604638,
+   "rank": "R1",
+   "furnace": "f14",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord520093127",
+   "power": 1448167,
+   "rank": "R1",
+   "furnace": "f14",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "●KING●\"Lipa\"",
+   "power": 1346226,
+   "rank": "R1",
+   "furnace": "f13",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord516717988",
+   "power": 1077599,
+   "rank": "R1",
+   "furnace": "f10",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "fghggf",
+   "power": 1069551,
+   "rank": "R1",
+   "furnace": "f12",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "LORD MAMA",
+   "power": 739448,
+   "rank": "R1",
+   "furnace": "f11",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "lord519520013",
+   "power": 733151,
+   "rank": "R1",
+   "furnace": "f12",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "omaisquerido",
+   "power": 700885,
+   "rank": "R1",
+   "furnace": "f15",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "unknown_user",
+   "power": 369753,
+   "rank": "R1",
+   "furnace": "f8",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fabrícia",
+   "power": 278059,
+   "rank": "R1",
+   "furnace": "f8",
+   "alliance": "蛤",
+   "allianceTag": "HUH",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "XR'",
+   "power": 100152435,
+   "rank": "R5",
+   "furnace": "fc5",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Snow_Lily",
+   "power": 323884206,
+   "rank": "R4",
+   "furnace": "fc8",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Angel633",
+   "power": 321416456,
+   "rank": "R3",
+   "furnace": "fc7",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Harmony Harmony",
+   "power": 173509625,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fran",
+   "power": 82002498,
+   "rank": "R3",
+   "furnace": "fc3",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "EmpressSolstice",
+   "power": 57225800,
+   "rank": "R3",
+   "furnace": "f30",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Zou Zou",
+   "power": 2263489,
+   "rank": "R3",
+   "furnace": "f16",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "WorldBankˡˢᵗ",
+   "power": 205887469,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26",
+   "labyrinth": 1155,
+   "labyrinthRank": 72
+  },
+  {
+   "chiefName": "Small bird",
+   "power": 180667559,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "The wolf",
+   "power": 179754343,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Shield",
+   "power": 179078897,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ZestyMomma",
+   "power": 161276791,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "chobo",
+   "power": 151474921,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "gustavo1318",
+   "power": 146324398,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "이여사",
+   "power": 143743548,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "JuanCedeño",
+   "power": 122266151,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "ડ ı ꪀ ᥴ ꪖ ꪀ",
+   "power": 116464038,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Xandier",
+   "power": 115534134,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sub33",
+   "power": 109324256,
+   "rank": "R1",
+   "furnace": "fc4",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Kiba",
+   "power": 91235054,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Felindra",
+   "power": 82259150,
+   "rank": "R1",
+   "furnace": "fc2",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "MagicMax1901",
+   "power": 75821838,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "مارداصفر2",
+   "power": 74901002,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Marcia",
+   "power": 63536533,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "anja",
+   "power": 57545247,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "FrostQueenARC",
+   "power": 53269891,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Jesse's Farm",
+   "power": 49420195,
+   "rank": "R1",
+   "furnace": "f29",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SatoshiNakamoto",
+   "power": 46370822,
+   "rank": "R1",
+   "furnace": "f28",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "HarryPotter",
+   "power": 35821398,
+   "rank": "R1",
+   "furnace": "f27",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "~FireQueen~",
+   "power": 16136491,
+   "rank": "R1",
+   "furnace": "f24",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "~MoonlightFáírý",
+   "power": 13136786,
+   "rank": "R1",
+   "furnace": "f25",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "العنزي صغير",
+   "power": 5546753,
+   "rank": "R1",
+   "furnace": "f21",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "doogie",
+   "power": 0,
+   "rank": "R1",
+   "furnace": "f17",
+   "alliance": "ArcticTheEternal",
+   "allianceTag": "FIO",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Hart",
+   "power": 239397683,
+   "rank": "R5",
+   "furnace": "fc5",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Lord of Twoice",
+   "power": 160564682,
+   "rank": "R3",
+   "furnace": "fc6",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Tuxso",
+   "power": 84834881,
+   "rank": "R3",
+   "furnace": "fc1",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "FarmingForGerafs",
+   "power": 122103268,
+   "rank": "R2",
+   "furnace": "fc3",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Towndrunk",
+   "power": 110517034,
+   "rank": "R2",
+   "furnace": "fc2",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Birchey79",
+   "power": 94222001,
+   "rank": "R2",
+   "furnace": "fc4",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DIXONYAMADA",
+   "power": 90660481,
+   "rank": "R2",
+   "furnace": "fc3",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "جعفـࢪ",
+   "power": 51201146,
+   "rank": "R2",
+   "furnace": "f28",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "fuchsia skull",
+   "power": 14390107,
+   "rank": "R2",
+   "furnace": "f23",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "baldwin lil",
+   "power": 11786974,
+   "rank": "R2",
+   "furnace": "f23",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "poiarish",
+   "power": 9683546,
+   "rank": "R2",
+   "furnace": "f21",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "TheLastFallen",
+   "power": 333586456,
+   "rank": "R1",
+   "furnace": "fc6",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26",
+   "labyrinth": 1282,
+   "labyrinthRank": 38
+  },
+  {
+   "chiefName": "TheLastFarm",
+   "power": 192987395,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Sr Freitas",
+   "power": 136331918,
+   "rank": "R1",
+   "furnace": "fc3",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Arthorius",
+   "power": 114827816,
+   "rank": "R1",
+   "furnace": "fc5",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "보라라",
+   "power": 86045818,
+   "rank": "R1",
+   "furnace": "fc1",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Manrengar056",
+   "power": 73477831,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "mini kizza",
+   "power": 69274243,
+   "rank": "R1",
+   "furnace": "fc1",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "camtard",
+   "power": 64986682,
+   "rank": "R1",
+   "furnace": "f29",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "gustavo 1318",
+   "power": 61494138,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Elaine",
+   "power": 60132513,
+   "rank": "R1",
+   "furnace": "f30",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "orbi",
+   "power": 57489972,
+   "rank": "R1",
+   "furnace": "f28",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Fc Mason",
+   "power": 51302405,
+   "rank": "R1",
+   "furnace": "f29",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "SilverFang",
+   "power": 49305877,
+   "rank": "R1",
+   "furnace": "f29",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Paw",
+   "power": 48980878,
+   "rank": "R1",
+   "furnace": "fc1",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "KhenHM",
+   "power": 45712980,
+   "rank": "R1",
+   "furnace": "f28",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Jobard",
+   "power": 40315414,
+   "rank": "R1",
+   "furnace": "f28",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "leonPCL",
+   "power": 30693098,
+   "rank": "R1",
+   "furnace": "f27",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "sultan 24",
+   "power": 29758142,
+   "rank": "R1",
+   "furnace": "f26",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Rommerocks",
+   "power": 26363790,
+   "rank": "R1",
+   "furnace": "f26",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Angels farm",
+   "power": 15847700,
+   "rank": "R1",
+   "furnace": "f26",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "Satoru Gojo Sam",
+   "power": 15562798,
+   "rank": "R1",
+   "furnace": "f24",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "RJIA21",
+   "power": 11172683,
+   "rank": "R1",
+   "furnace": "f27",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "DonPepe",
+   "power": 10029966,
+   "rank": "R1",
+   "furnace": "f23",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AbdullahFarm",
+   "power": 8450582,
+   "rank": "R1",
+   "furnace": "f23",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "andre_farm",
+   "power": 6189263,
+   "rank": "R1",
+   "furnace": "f22",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
+   "state": "3187",
+   "date": "2026.12.26"
+  },
+  {
+   "chiefName": "AHERNÁNDEZ 0",
+   "power": 5380869,
+   "rank": "R1",
+   "furnace": "f20",
+   "alliance": "LittleFio",
+   "allianceTag": "Fio",
    "state": "3187",
    "date": "2026.12.26"
   }
