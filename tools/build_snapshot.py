@@ -332,6 +332,12 @@ ALLIANCES = {
     # (no id, power 0); it is dropped and memberCount counts real members.
     # Scope: every alliance over 10B power in each state (by get_kingdom); the
     # next one down in 3187, [HUH], is 5.5B.
+    # Labyrinth boards (get_kingdom_leaderboard type 20) are wosoracle's cached
+    # copies from 12:57Z (3187) and 14:40Z (3178) on Dec 26, ~10h older than the
+    # rosters. Board entries were matched to roster players by player id and
+    # take the roster's current tag and name, so renames since then (Santa
+    # Scham -> Schamser, Shrek -> Priest SHREK) and ⓋⒶⒹⒺⓇ, listed
+    # alliance-less on the board but now in SHE, still join.
     # 3178_TTCA is [Ttc]東都Academy -- keyed apart from [TTC] so the file names
     # don't collide on case-insensitive filesystems.
     "3178_VKR": {
